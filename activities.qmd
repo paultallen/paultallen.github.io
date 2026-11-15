@@ -23,15 +23,17 @@ Informal service:
 
 Professional development:
 
-- 2024-2025: I participated in monthly Math Department professional development activities; participated in the campus-wide _Escala_ program.
+- 2024-2025: I participated in monthly Math Department professional development activities, and  participated in the campus-wide _Escala_ program.
 - 2025-2026: I facilitated a campus-wide pedagogy reading group that met monthly throughout the year.
-- 2025-2026: I attended the [Fall 2025 ArizMATYC conference](https://arizmatyc.org/wp/fall-2025-conference/) and the [Spring 2026 MAA Rocky Mountain Section Meeting](https://www.rockymountain.maa.org/events/2026-section-meeting)
+- 2025: I attended the [Fall 2025 ArizMATYC conference](https://arizmatyc.org/wp/fall-2025-conference/) 
+- 2026: I attended the [Spring 2026 MAA Rocky Mountain Section Meeting](https://www.rockymountain.maa.org/events/2026-section-meeting), and participated in the pre-meeting workshop on _Desmos_.
+- 2026: I participated in the workshop _Getting Started with Online Courses_ through the [New Mexico Online Hub](https://nmonlinehub.com/).
 
 Curriculum Development:
 
-- 2025-2026: I was awarded an Open Textbook grant from the UNM OER program to develop a calculus curriculum and online textbook.
-- 2025-2026: I wrote a course packet and corresponding website for an activity-based curriculum for the introductory algebra course (Math 100) at UNM-Taos.
-- 2025-present: As part of the UNM-Taos Kickstarter II grant, I am working to develop technology modules for our algebra courses.
+- 2025-2026: I was awarded an Open Textbook grant from the UNM OER program to develop a calculus curriculum and online textbook. The online textbook is anticipated to be publicly available in Spring 2027.
+- 2025-2026: I wrote course packets and corresponding websites for an activity-based curriculum for the pre-algebra (Math 99) and introductory algebra courses (Math 100) at UNM-Taos.
+- 2025-present: As part of the UNM-Taos Kickstarter II grant, I am working to develop technology modules for our algebra/precalculus course sequence.
 - 2026-present: as part of the UNM-Taos Kickstarter II grant, I am working to coordinate the scaffolding of topics and material across our mathematics courses.
 
 Other activities:
