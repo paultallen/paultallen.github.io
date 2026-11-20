@@ -21,6 +21,8 @@ _coming soon_
 
 - [Math Practice](https://paultallen.github.io/math_facts_practice/index.html) A mobile-friendly site where students can drill themselves on basic addition, subtraction, multiplication, division.
 
+- [Glued tic-tac-toe](https://paultallen.github.io/tic-tac-toe/) A mobile-friendly site where you can play tic-tac-toe on a square with glued edges. Inspired by activities in Jeffrey Week's book _The Shape of Space_.
+
 :::{.content-hidden}
 ## Differential Equations
 _coming later_
