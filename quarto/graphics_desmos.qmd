@@ -1,0 +1,42 @@
+# Graphics with Desmos
+
+
+## Notes
+
+- The "share" feature in Desmos provides basic code, but it needs to be  modified to include a title.
+
+- You can also change the width/height of the graphic in the code.
+- The rendered result includes a link to the Desmos page!
+- Put the iframe inside a centered div to center the graphic.
+- Wrap the whole thing in a Figure div so that you can cross-reference it. 
+- The code below only renders with html output. If you want to render both html and pdf, then use conditional output: with the fancy iframe for html, and a static image file (which Desmos will generate for you) in the pdf case.
+
+
+## Sample code for html output
+```
+::: {#fig-desmos}
+::: {.text-center}
+<iframe title="A function with a local maximum that is not a global maximum." 
+src="https://www.desmos.com/calculator/6zw11qui6c?embed" 
+width="500" height="300" style="border: 1px solid #ccc" frameborder=0>
+</iframe>
+:::
+A function with a local maximum that is not a global maximum.
+:::
+```
+
+
+Here is the result.
+
+
+::: {#fig-desmos}
+::: {.text-center}
+<iframe title="A function with a local maximum that is not a global maximum." 
+src="https://www.desmos.com/calculator/6zw11qui6c?embed" 
+width="500" height="300" style="border: 1px solid #ccc" frameborder=0>
+</iframe>
+:::
+A function with a local maximum that is not a global maximum.
+:::
+
+

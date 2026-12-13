@@ -1,0 +1,45 @@
+---
+title: "Quarto for course materials"
+---
+
+I use [Quarto](https://quarto.org/) to write the materials for my mathematics courses. One set of source files produces both a website and a printable PDF workbook. These pages collect what I've learned along the way: setup notes, templates, and code snippets.
+
+Caveat: I am not an expert in Quarto, typesetting, or programming. I use an AI agent to help me write my code.
+
+## 2026 MAA presentation
+
+[Accessible Course Materials with Quarto Markdown](2026_maa_presentation.qmd), Rocky Mountain Section Meeting of the MAA, April 2026.
+
+## Getting started
+
+- [My setup](my_setup.qmd): what to install, and how I start a new document
+
+## Document templates
+
+- [Homework template](homework_template.qmd)
+
+- [Quiz template](quiz_template.qmd)
+
+## Code snippets
+
+- [Graphics with Python](graphics_python.qmd)
+
+- [Graphics with Desmos](graphics_desmos.qmd)
+
+- [Document environments](document_environments.qmd): theorems, examples, exercises
+
+- [Multiple columns](multiple_columns.qmd)
+
+- [Show/hide solutions](toggle_solutions.qmd)
+
+- [Tables](tables.qmd)
+
+## Books and websites
+
+- [Book websites](book_setup.qmd): a website and a PDF from the same source, published with GitHub Pages
+
+- [Websites](website_setup.qmd): HTML-only sites
+
+## Courses built this way
+
+- [Introductory Algebra (Math 100)](https://paultallen.github.io/math_100/)

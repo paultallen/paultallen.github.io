@@ -1,0 +1,61 @@
+---
+toc: false
+number-sections: false
+format-links: false
+
+format:
+  html:
+    embed-resources: true
+
+  pdf: 
+    geometry:
+    - margin = 0.75in
+    number-sections: false
+
+jupyter: python3
+echo: false
+---
+
+2026 Spring, Math 123
+
+# Quiz 1 - Linear Functions
+
+1. Sketch the graph of the function $f(x) = 3(x-2) + 6$. Find and label the $x$ and $y$ intercepts.
+```{=latex}
+\vspace{2in}
+```
+
+2. Find the equation of the line whose graph is given below.
+```{python}
+#| fig-alt: "A line passing through the points (1,5) and (7,2) on a coordinate plane with no tick marks"
+#| fig-align: center
+
+import matplotlib.pyplot as plt
+import numpy as np
+
+fig, ax = plt.subplots(figsize=(3, 2))
+
+m = (2 - 5) / (7 - 1)
+b = 5 - m * 1
+
+x = np.linspace(-1, 12, 100)
+y = m * x + b
+
+ax.plot(x, y, 'b-')
+ax.plot([1, 7], [5, 2], 'ko', markersize=6)
+
+ax.annotate('(1, 5)', xy=(1, 5), xytext=(1.3, 5.1), fontsize=11)
+ax.annotate('(7, 2)', xy=(7, 2), xytext=(7.1, 2.1), fontsize=11)
+
+ax.axhline(0, color='black', linewidth=0.8)
+ax.axvline(0, color='black', linewidth=0.8)
+
+ax.set_xticks([])
+ax.set_yticks([])
+
+plt.tight_layout()
+plt.show()
+```
+```{=latex}
+\vspace{2in}
+```

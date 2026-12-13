@@ -1,0 +1,14 @@
+# Homework template
+
+A simple homework assignment, with problems given in an enumerated list.
+
+- [Homework assignment HTML output](sample_documents/homework.html)
+
+- [Homework assignment PDF output](sample_documents/homework.pdf)
+
+Here is the source code.
+
+```{.markdown include="sample_documents/homework.qmd" filename="homework.qmd"}
+```
+
+

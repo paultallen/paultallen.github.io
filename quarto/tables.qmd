@@ -1,0 +1,86 @@
+# Tables
+
+Tables are a bit of a hassle, as they render quite differently in HTML and PDF.
+
+## Markdown tables with more room in the PDF
+
+For an ordinary table, a markdown table works in both formats. The key is to increase the row height in the PDF version; otherwise the table is too crowded. The `{=latex}` blocks are ignored in HTML.
+
+````{.md}
+:::{#fig-gini-squirrel-accumulation}
+```{=latex}
+\renewcommand{\arraystretch}{1.5}
+```
+| Percent of Squirrels | Percent of Piñon Nuts|
+| --- | --- |
+| 0.2 = lowest 20% | $\frac{10}{300} \approx 0.03$ |
+| 0.4 = lowest 40% | $\frac{10+25}{300}\approx 0.12$|
+| 0.6 = lowest 60% | |
+| 0.8 = lowest 80% | |
+| 1.0 = 100% | |
+
+```{=latex}
+\renewcommand{\arraystretch}{1}
+```
+
+The accumulation table for the squirrels of Fred Baca Park.
+:::
+````
+
+Here is how this renders in HTML:
+
+:::{#fig-gini-squirrel-accumulation}
+```{=latex}
+\renewcommand{\arraystretch}{1.5}
+```
+| Percent of Squirrels | Percent of Piñon Nuts|
+| --- | --- |
+| 0.2 = lowest 20% | $\frac{10}{300} \approx 0.03$ |
+| 0.4 = lowest 40% | $\frac{10+25}{300}\approx 0.12$|
+| 0.6 = lowest 60% | |
+| 0.8 = lowest 80% | |
+| 1.0 = 100% | |
+
+```{=latex}
+\renewcommand{\arraystretch}{1}
+```
+
+The accumulation table for the squirrels of Fred Baca Park.
+:::
+
+Always reset `\arraystretch` to 1 afterward, or every later table in the document inherits the extra height.
+
+To widen the columns of a markdown table, add a width option on the line after it:
+
+```{.md}
+: {tbl-colwidths="[25,50,25]"}
+```
+
+## Fill-in tables for a workbook
+
+When students write in the table, the PDF version needs a line under every row and room for handwriting, which a markdown table doesn't give. I write two versions: a markdown table for the website, and a LaTeX table for the PDF.
+
+````{.md}
+::: {.content-visible when-format="html"}
+| Fraction | Simplified Fraction | Decimal |
+|----------|---------------------|---------|
+| $\dfrac{1}{10}$ |  |  |
+| $\dfrac{2}{10}$ |  |  |
+:::
+
+```{=latex}
+\renewcommand{\arraystretch}{2.2}
+\begin{tabular}{|p{1.6in}|p{2.2in}|p{1.6in}|}
+\hline
+\textbf{Fraction} & \textbf{Simplified Fraction} & \textbf{Decimal} \\
+\hline
+$\dfrac{1}{10}$ &  &  \\ \hline
+$\dfrac{2}{10}$ &  &  \\ \hline
+\end{tabular}
+\renewcommand{\arraystretch}{1}
+```
+````
+
+- The `p{}` widths fix each column's width. With 1 inch margins, keep the total to about 6.4 inches.
+
+- An `\arraystretch` of 2.2 to 2.5 leaves room for handwritten fractions.

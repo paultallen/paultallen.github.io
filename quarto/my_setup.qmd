@@ -1,0 +1,23 @@
+# My setup
+
+## What to download/install
+
+I'm using a Mac, and I downloaded/installed the following:
+
+- I'm using Visual Studio Code for my text editor: <https://code.visualstudio.com/download>
+
+- I use Python to generate graphics. I'm a simple guy, and I used Anaconda to install Python 3. (This caused me a little bit of grief later on, when I had to tell Quarto which interpreter to use.) <https://www.anaconda.com/download>
+
+- And of course, it is necessary to download Quarto. <https://quarto.org/docs/get-started/>
+
+- Also, the Quarto VS Code extension. <https://marketplace.visualstudio.com/items?itemName=quarto.quarto>
+
+## How to start a new document
+
+With all these things installed, I typically get started as follows:
+
+- From VS Code, I select "New Window".
+
+- In the new window, I select "Open" and open the folder I want to work in (creating a new folder if needed).
+
+- Now I have my workspace up and running. I can create a new document with "New Text File" (CMD+N), saving it as `filename.qmd`

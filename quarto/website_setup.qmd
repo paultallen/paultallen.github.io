@@ -1,0 +1,48 @@
+# Websites
+
+It is also possible to create HTML websites that don't have a PDF version. The overall process is similar to the book website, but there are a few subtle differences in the structure of the `.yml` file.
+
+Here is a sample `_quarto.yml` for a website with a sidebar.
+
+```{.md filename="_quarto.yml"}
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Desmos tutorials"
+  page-navigation: true
+  sidebar:
+    style: "docked"
+    search: true
+    contents:
+    - index.qmd
+    - section: "Scientific calculator"
+      contents:
+      - scientific_getting_started.qmd
+      - scientific_fractions.qmd
+      - scientific_practice.qmd
+    - section: "Graphing calculator"
+      contents:
+      - graphing_getting_started.qmd
+
+  page-footer: "Created by Paul T Allen. The CC-BY license applies. <https://creativecommons.org/licenses/by/4.0/>"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+```
+
+The main differences from a book:
+
+- `type: website` instead of `type: book`.
+
+- Pages are listed under `website:` in a `sidebar` (or a `navbar`), instead of under `book:` as `chapters`.
+
+- There is no PDF output, so there's no `pdf:` section and no need for TinyTeX when publishing.
+
+- `page-navigation: true` adds "previous" and "next" links at the bottom of each page, following the sidebar order.
+
+Publishing works the same way as for a book website. See [Book websites](book_setup.qmd).

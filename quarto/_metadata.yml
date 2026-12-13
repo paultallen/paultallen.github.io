@@ -1,0 +1,4 @@
+# Settings for the pages in quarto/ (the sidebar is defined in ../_quarto.yml).
+toc-location: right
+filters:
+  - include-code-files

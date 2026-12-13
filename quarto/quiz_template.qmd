@@ -1,0 +1,11 @@
+# Quiz template
+
+A simple quiz, with blank spaces for students to write their answers in the PDF version.
+
+- [Quiz HTML output](sample_documents/quiz.html)
+
+- [Quiz PDF output](sample_documents/quiz.pdf)
+
+Here is the source code.
+```{.markdown include="sample_documents/quiz.qmd" filename="quiz.qmd"}
+```

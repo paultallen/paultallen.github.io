@@ -1,0 +1,67 @@
+# Show/hide solutions
+
+Sometimes I want the solution to a problem available, but not immediately visible. In a course book, I usually want the solution to be collapsible on the website and completely absent from the printed workbook, where students do the work themselves.
+
+## Collapsible in HTML, hidden in PDF (my default)
+
+Wrap a collapsed callout in a `.content-visible` div. The callout gives a tidy box with a clickable title, and unlike `<details>`, it can contain executable code cells, so a solution can include a plot.
+
+```{.md}
+1. Find the $x$ intercept of the line $y = 4x - 6$.
+
+:::{.content-visible when-format="html"}
+:::{.callout-tip collapse="true" title="Solutions"}
+Set $y = 0$ to obtain $0 = 4x - 6$, so $x = \frac{3}{2}$.
+:::
+:::
+```
+
+Here is the HTML output. Click on the title to expand the solution.
+
+1. Find the $x$ intercept of the line $y = 4x - 6$.
+
+:::{.content-visible when-format="html"}
+:::{.callout-tip collapse="true" title="Solutions"}
+Set $y = 0$ to obtain $0 = 4x - 6$, so $x = \frac{3}{2}$.
+:::
+:::
+
+I put one solutions callout after each group of problems, rather than one per problem.
+
+## Collapsible in HTML, visible in PDF
+
+Leave off the `.content-visible` wrapper. The callout is collapsed on the website and printed open in the PDF.
+
+```{.md}
+:::{.callout collapse="true"}
+## Solution
+
+Here is the content of the problem solution, visible in PDF output, and surrounded by a nice box.
+:::
+```
+
+Here is the HTML output:
+
+:::{.callout collapse="true"}
+## Solution
+
+Here is the content of the problem solution, visible in PDF output, and surrounded by a nice box.
+:::
+
+## Using `<details>`
+
+An HTML `<details>` element also toggles. It is lighter weight, but it can't hold code cells, and it has no box around it.
+
+```{.md}
+<details>
+<summary>Solution</summary>
+Here is the content of the problem solution.
+</details>
+```
+
+Here is the HTML output:
+
+<details>
+<summary>Solution</summary>
+Here is the content of the problem solution.
+</details>

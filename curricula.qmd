@@ -17,6 +17,10 @@ _coming soon_
 ## Applications Calculus
 _coming soon_
 
+## Quarto for Course Materials
+
+[Quarto for course materials](quarto/index.qmd): setup notes, templates, and code snippets for writing course materials in Quarto, including the slides from my 2026 MAA talk.
+
 ## Other Projects
 
 - [Math Practice](https://paultallen.github.io/math_facts_practice/index.html) A mobile-friendly site where students can drill themselves on basic addition, subtraction, multiplication, division.

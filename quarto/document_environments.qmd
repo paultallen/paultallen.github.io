@@ -1,0 +1,151 @@
+# Document environments
+
+The general framework is to wrap the content in a div (using triple-colon) and then use the label to indicate the type of object.
+
+Wrapping the whole thing in a `.callout` div creates the nice border.
+
+It seems to be important to leave a blank line before the div.
+
+See [Quarto Guide on cross-referencing](https://quarto.org/docs/authoring/cross-references.html#theorems-and-proofs) for a list of possible types.
+
+## Theorems and proofs
+
+Here is some code:
+````{.md}
+:::{.callout}
+:::{#thm-product-rule}
+## Product Rule 
+$$
+\frac{d}{dx}\left( f\cdot g\right) = \frac{df}{dx} g + f\frac{dg}{dx}.
+$$
+:::
+
+:::{.proof}
+Left as an exercise to the interested reader.
+:::
+
+Induction and @thm-product-rule yields the following.
+
+:::{#cor-exponential}
+If $k\in \mathbb N$ then 
+$$
+\frac{d}{dx} e^{kx} = k e^{kx}.
+$$
+:::
+:::
+````
+
+And here is the corresponding output:
+
+:::{.callout}
+:::{#thm-product-rule}
+## Product Rule 
+$$
+\frac{d}{dx}\left( f\cdot g\right) = \frac{df}{dx} g + f\frac{dg}{dx}.
+$$
+:::
+
+:::{.proof}
+Left as an exercise to the interested reader.
+:::
+
+Induction and @thm-product-rule yields the following.
+
+:::{#cor-exponential}
+If $k\in \mathbb N$ then 
+$$
+\frac{d}{dx} e^{kx} = k e^{kx}.
+$$
+:::
+:::
+
+## Examples
+
+Here is some code:
+```{.md}
+:::{.callout}
+:::{#exm-another-line}
+Find the $x$ intercept of the line $y = 4x - 6$.
+
+:::{.solution}
+
+We set $y=0$ to obtain $0 = 4x - 6$.
+
+Solving for $x$ we find that $x = \frac{3}{2}$.
+:::
+:::
+:::
+```
+
+And here is the output:
+
+:::{.callout}
+:::{#exm-another-line}
+Find the $x$ intercept of the line $y = 4x - 6$.
+
+:::{.solution}
+
+We set $y=0$ to obtain $0 = 4x - 6$.
+
+Solving for $x$ we find that $x = \frac{3}{2}$.
+:::
+:::
+:::
+
+## Exercises and solutions
+
+For this part, I didn't wrap in a `.callout`.
+
+Here is the code:
+
+```{.md}
+:::{#exr-frac-addition}
+Compute
+
+a. $\frac12 + \frac23$
+b. $\frac13 + \frac14$
+:::
+
+:::{#exr-frac-multiplication}
+Compute
+
+a. $\frac12 \times \frac23$
+b. $\frac13 \times \frac14$
+:::
+
+:::{#sol-frac-addition}
+a. $1\frac16$
+b. $\frac{7}{12}$
+:::
+
+:::{#sol-frac-multiplication}
+a. $\frac13$
+b. $\frac{1}{12}$
+:::
+```
+
+Here is the corresponding output:
+
+:::{#exr-frac-addition}
+Compute
+
+a. $\frac12 + \frac23$
+b. $\frac13 + \frac14$
+:::
+
+:::{#exr-frac-multiplication}
+Compute
+
+a. $\frac12 \times \frac23$
+b. $\frac13 \times \frac14$
+:::
+
+:::{#sol-frac-addition}
+a. $1\frac16$
+b. $\frac{7}{12}$
+:::
+
+:::{#sol-frac-multiplication}
+a. $\frac13$
+b. $\frac{1}{12}$
+:::

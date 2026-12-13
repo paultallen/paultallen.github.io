@@ -1,0 +1,218 @@
+# Book websites
+
+Quarto allows you to create books that are rendered both as HTML websites and also printable PDF documents.
+I call these "book websites".
+
+## Project creation
+
+Book websites requires several different files.
+Here is the workflow that I use to create book websites.
+My process follows the instructions given in the Quarto documentation:
+
+<https://quarto.org/docs/books/>
+
+These notes assume using VS Code, and also assume the website will be hosted on GitHub.
+
+### Create default project
+Using VS Code, I select the command "Create Project" and then select "Book Project."
+This creates bunch of files.
+After rendering, you'll have a website as well as a pdf document, both living in the directory `_book`.
+
+I don't like the default setup, so I make some changes right away.
+
+### Changes to `_quarto.yml`
+
+We first make some changes to the file `_quarto.yml`.
+I want the output to be in a directory called `docs`. Do this by making the first three lines of the yml file
+```{.md}
+project:
+  type: book
+  output-dir: docs
+```
+Render the project again. All the html, and the pdf output, should be inside the `docs` directory. You no longer need the `_book` directory.
+
+Second, change the title and author. You are not Nora Jones.
+
+Change the `date` option to read
+```{.md}
+date: today
+```
+
+Finally, remove the line 
+```
+- summary.qmd
+```
+because we aren't going to have a summary page.
+
+### Changes to content
+
+Go ahead and delete file `summary.qmd`.
+
+Modify the content of `index.qmd` and `intro.qmd`.
+
+### Deploy via GitHub Pages
+Let's go ahead and publish the empty shell of a book website to the internet.
+
+As the Quarto guide makes clear, there are several options for how to do this. I use a GitHub Action: every time I push to `main`, GitHub renders the project and publishes the result to a separate `gh-pages` branch.
+
+<https://quarto.org/docs/publishing/github-pages.html#github-action>
+
+With this method, the rendered `docs` directory stays on my computer for previewing and never gets committed. Only the source files go to GitHub. The repository can be private (with a GitHub Pro account) while the website is public.
+
+Here are the steps:
+
+1. Create a GitHub repository. Make the name something like `math_123`.
+
+2. Move all of the project files in to the main directory of the repository.
+
+3. Create a `.gitignore` file so the rendered output stays off of GitHub:
+
+    ```{.md filename=".gitignore"}
+    /.quarto/
+    /docs/
+    *.quarto_ipynb
+    .DS_Store
+    ```
+
+4. If the project uses Python, create a `requirements.txt` file listing the packages GitHub needs to install, one per line:
+
+    ```{.md filename="requirements.txt"}
+    jupyter
+    matplotlib
+    numpy
+    pyyaml
+    ```
+
+5. Create the file `.github/workflows/publish.yml` with the following contents. If the project has no Python, delete the two Python steps. If the project has no PDF output, delete the `with: tinytex: true` lines.
+
+    ```{.md filename=".github/workflows/publish.yml"}
+    on:
+      push:
+        branches: [main]
+
+    name: Render and publish
+
+    jobs:
+      build-deploy:
+        runs-on: ubuntu-latest
+        permissions:
+          contents: write
+        steps:
+          - name: Check out repository
+            uses: actions/checkout@v4
+
+          - name: Set up Python
+            uses: actions/setup-python@v5
+            with:
+              python-version: '3.11'
+
+          - name: Install Python packages
+            run: pip install -r requirements.txt
+
+          - name: Set up Quarto
+            uses: quarto-dev/quarto-actions/setup@v2
+            with:
+              tinytex: true
+
+          - name: Render and publish to gh-pages
+            uses: quarto-dev/quarto-actions/publish@v2
+            with:
+              target: gh-pages
+            env:
+              GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    ```
+
+6. Commit and push to GitHub. On `github.com`, the Actions tab shows the render running. A green check means it worked, and there is now a `gh-pages` branch.
+
+7. Go to the repository on `github.com`. Select Settings at the top, and then Pages on the left side. You want to "deploy from a branch". You want the branch to be `gh-pages`. You want the folder to be `/ (root)`. You want to save this information. (This step is only needed once.)
+
+8. At the top, there could be a warning that the website is public. There should also be something indicating that the site is published, along with the url and an invitation to visit the site. Visit the site - it worked!
+
+From now on, publishing is just commit and push. If the site doesn't update, check the Actions tab for a red X.
+
+## Sample `.yml` file
+
+Here is a sample `.yml` file showing the structure of a book project.
+
+```{.md filename="_quarto.yml"}
+project:
+  type: book
+  output-dir: docs
+
+book:
+  title: "Math 1220"
+  author: "Paul T Allen"
+  date: today
+
+  chapters:
+    - index.qmd
+    - part: "Functions"
+      chapters:
+      - functions.qmd
+    - part: "Linear Models"
+      chapters:
+      - linear_intro.qmd
+      - linear_project.qmd
+    - part: "Quadratic and Square Root Models"
+      chapters:
+      - quad_intro.qmd
+      - quad_transformations.qmd
+      - quad_complete_square.qmd
+      - quad_square_root.qmd
+      - quad_parameter_fitting.qmd
+      - quad_project.qmd
+      - quad_review.qmd
+    - part: "Exponentials and Logarithms"
+      chapters:
+      - exp_intro.qmd
+      - exp_logarithms.qmd
+      - exp_calculator.qmd
+      - exp_percent_growth.qmd
+      - exp_natural_base.qmd
+      - exp_project.qmd
+      - exp_review.qmd
+    - part: "Power Functions"
+      chapters:
+      - power_intro.qmd
+      - power_plotting.qmd
+      - power_construction.qmd
+      - power_general.qmd
+      - power_review.qmd
+      - power_project.qmd
+    - part: "Data and curve-fitting"
+      chapters:
+      - data_linear_fitting.qmd
+      - data_log_plots.qmd
+      - data_log_log.qmd
+      - data_interest.qmd
+    - part: "Compositions and Inverses"
+      chapters:
+      - comp_intro.qmd
+      - comp_inverses.qmd
+      - comp_applications.qmd
+      
+ 
+  page-footer: "Created by Paul T Allen. <br> The CC-BY license applies: <https://creativecommons.org/licenses/by/4.0/>"
+
+format:
+  html:
+    number-depth: 2
+    theme:
+      - cosmo
+      - brand
+    fig-align: center
+    fig-width: 5
+
+  pdf:
+    number-depth: 1
+    documentclass: scrbook
+    toc: true
+    toc-depth: 2
+    geometry:
+    - margin=1in
+    fig-align: center
+    fig-width: 5
+
+jupyter: python3
+echo: false 
+```

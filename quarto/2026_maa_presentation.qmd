@@ -1,0 +1,606 @@
+---
+title: "Accessible Course Materials with Quarto Markdown"
+author: "Paul T Allen"
+institute: "University of New Mexico - Taos"
+subtitle: "MAA Rocky Mountain Section Meeting, April 2026"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    chalkboard: true
+    smaller: true
+    scrollable: true
+    toc: true
+    toc-title: "Outline"
+    toc-depth: 1
+    code-line-numbers: false 
+    include-in-header:
+      text: |
+        <style>
+        .sourceCode {
+          border: none !important;
+          box-shadow: none !important;
+        }
+        </style>
+---
+
+# Goals & Motivations
+
+A bit about how I came to Quarto Markdown.
+
+## My technology goals
+
+Create classroom materials that...
+
+- are ADA accessible (per new mandates),
+  
+- can easily be posted to LMS (Canvas, in my case),
+  
+- can easily be printed (worksheets, quizzes, etc.),
+
+- have beautifully formatted math symbols (comparable to LaTeX), and
+
+- have nicely formatted graphics.
+
+A single framework that works for both
+
+- small daily documents (handouts, quizzes, homework assignments) and
+
+- larger projects (course packets, course websites).
+
+
+## My background
+
+I am...
+
+- a longtime LaTeX user, both for classroom materials and for scholarship. 
+
+- inclined towards open-source (and wary about getting locked into a proprietary framework).
+
+- comfortable with a range coding environments (from C to Python).
+
+But...
+
+- _I don't want to change or learn (any more than I have to)._
+
+- _I would rather be paddling than programming._
+
+## My route to Quarto
+
+Things I tried first, but ended up not using:
+
+- LaTeX tagging <https://people.clas.ufl.edu/jnowell/latex-accessibility/>
+  
+- Microsoft Word
+  
+- PreTeXt <https://pretextbook.org/>
+
+
+
+# What is Quarto?
+
+## The Quarto workflow
+
+```{mermaid}
+%%{init: {'themeVariables': {'fontSize': '25px'}}}%%
+flowchart LR
+    Source["**Source Code**<br>Quarto markdown file"] --> Render["**Render**<br>via Pandoc"]
+    Render --> HTML["**HTML output**<br>ADA accesssible"]
+    Render --> PDF["**PDF output**<br>for printing (via LaTeX)"]
+    Render --> Other["**Many other formats**"]
+```
+
+
+## Markdown and Quarto Markdown
+
+:::: {.columns}
+
+::: {.column width="45%"}
+
+:::{.callout style="font-size: 1.5em;"}
+````
+# Markdown
+Markdown is a lightweight markup language with simple formatting symbols.
+
+## Markdown flavors
+The original Markdown specification left many details ambiguous. Developers have created extensions and variants, eg GitHub Flavored Markdown and Pandoc Markdown.
+
+## Quarto markdown
+Quarto markdown is built on Pandoc Markdown. Important features include executable code chunks and cross-referencing. 
+Output formats including HTML files, PDF files, revealjs presentations, and websites.
+````
+:::
+:::
+
+::: {.column width="45%"}
+
+::: {.callout}
+<h1 style="font-size: 1.2em;">Markdown</h1>
+Markdown is a lightweight markup language with simple formatting symbols.
+
+<h2 style="font-size: 1em;">Markdown flavors</h2>
+The original Markdown specification left many details ambiguous. Developers have created extensions and variants, eg GitHub Flavored Markdown and Pandoc Markdown.
+
+<h2 style="font-size: 1em;">Quarto markdown</h2>
+Quarto markdown is built on Pandoc Markdown. Key features include executable code chunks and cross-referencing. 
+Output formats include HTML files, PDF files, revealjs presentations, and websites.
+:::
+
+:::
+
+::::
+
+
+
+
+## Simple markdown formatting
+
+:::: {.columns}
+
+::: {.column width="45%"}
+
+:::{.callout style="font-size: 1.5em;"}
+````
+1. Pine trees are common across the southern Rocky Mountains.
+
+2. Pines in found in Taos County include
+   - the **Piñon pine**, 
+   - the _Pondarosa pine_, and
+   - the [Rocky Mountain Bristlecone (Wikipedia)](https://en.wikipedia.org/wiki/Pinus_aristata)
+````
+:::
+:::
+
+::: {.column width="45%"}
+
+::: {.callout}
+1. Pine trees are common across the southern Rocky Mountains.
+   
+2. Pines in found in Taos County include
+   - the **Piñon pine**, 
+   - the _Pondarosa pine_, and
+   - the [Rocky Mountain Bristlecone (Wikipedia)](https://en.wikipedia.org/wiki/Pinus_aristata)
+:::
+
+:::
+
+::::
+
+But what about mathematics?
+
+
+# Key features for mathematicians
+
+## Inline and displayed mathematics
+
+:::: {.columns}
+
+::: {.column width="45%"}
+
+:::{.callout style="font-size: 1.5em;"}
+````
+Given reasonable functions $f$ and $g$, we have
+
+$$
+\int f\,dg = fg - \int g\,df.
+$${#eq-ibp}
+
+Try applying @eq-ibp to the functions 
+$f(x) = \cos(x)$ 
+and
+$g(x) = 2x$.
+````
+:::
+:::
+
+::: {.column width="45%"}
+
+::: {.callout}
+Given reasonable functions $f$ and $g$, we have
+
+$$
+\int f\,dg = fg - \int g\,df.
+$${#eq-ibp}
+
+Try applying @eq-ibp to the functions 
+$f(x) = \cos(x)$ 
+and
+$g(x) = 2x$.
+:::
+
+:::
+
+::::
+
+Custom LaTeX macros are easy to include.
+
+- <https://quarto.org/docs/authoring/markdown-basics.html#equations>
+
+- <https://quarto.org/docs/authoring/cross-references.html#equations>
+
+
+## Formatted displayed mathematics
+
+:::: {.columns}
+
+::: {.column width="45%"}
+
+:::{.callout style="font-size: 1.5em;"}
+````
+We compute using the chain rule 
+$$
+\begin{aligned}
+\frac{d}{dx}\left( 
+  \frac{1}{\sqrt{1-x^2}}\right)
+&= \frac{d}{dx}\left( (1-x^2)^{-1/2} \right)
+\\[10pt]
+&= \left(-\frac12\right) 
+  (1-x^2)^{-3/2}(-2x)
+\\[10pt]
+&= \frac{x}{(1-x^2)^{3/2}}
+\end{aligned}
+$$
+````
+:::
+:::
+
+::: {.column width="45%"}
+
+::: {.callout}
+We compute using the chain rule 
+$$
+\begin{aligned}
+\frac{d}{dx}\left( \frac{1}{\sqrt{1-x^2}}\right)
+&= \frac{d}{dx}\left( (1-x^2)^{-1/2} \right)
+\\[10pt]
+&= \left(-\frac12\right) (1-x^2)^{-3/2}(-2x)
+\\[10pt]
+&= \frac{x}{(1-x^2)^{3/2}}
+\end{aligned}
+$$
+:::
+
+:::
+
+::::
+
+
+
+
+
+## Theorems and proofs
+
+:::: {.columns}
+
+::: {.column width="60%"}
+:::{.callout style="font-size: 1.5em;"}
+````
+:::{#thm-product-rule}
+## Product Rule 
+$$
+\frac{d}{dx}\left( f\cdot g\right) = \frac{df}{dx} g + f\frac{dg}{dx}.
+$$
+:::
+
+:::{.proof}
+Left as an exercise to the interested reader.
+:::
+
+Induction and @thm-product-rule yields the following.
+
+:::{#cor-exponential}
+If $k\in \mathbb N$ then 
+$$
+\frac{d}{dx} e^{kx} = k e^{kx}.
+$$
+:::
+````
+:::
+:::
+
+::: {.column width="40%"}
+
+::: {.callout}
+:::{#thm-product-rule}
+## Product Rule 
+$$
+\frac{d}{dx}\left( f\cdot g\right) = \frac{df}{dx} g + f\frac{dg}{dx}.
+$$
+:::
+
+:::{.proof}
+Left as an exercise to the interested reader.
+:::
+
+Induction and @thm-product-rule yields the following.
+
+:::{#cor-exponential}
+If $k\in \mathbb N$ then 
+$$
+\frac{d}{dx} e^{kx} = k e^{kx}.
+$$
+:::
+
+:::
+
+:::
+
+::::
+
+Customization is more difficult than in LaTeX, but all the basics are there: _Definition_, _Lemma_, _Proposition_, _Theorem_, _Corollary_, _Proof_, _Remark_, _Example_, _Exercise_, _Solution_,...
+
+- <https://quarto.org/docs/authoring/cross-references.html#theorems-and-proofs>
+
+
+## Graphics: Python
+
+:::: {.columns}
+
+::: {.column width="45%"}
+
+:::{.callout style="font-size: 1.5em;"}
+````
+We can execute Python code _in situ_.
+
+```{{python}}
+#| label: fig-sine
+#| fig-cap: "A simple sine wave"
+#| fig-alt: "Graph of sine from 0 to 2π"
+
+import matplotlib.pyplot as plt
+import numpy as np
+
+plt.figure(figsize=(5, 3))
+x = np.linspace(0, 2 * np.pi, 100)
+y = np.sin(x)
+
+plt.plot(x, y)
+plt.title("Sine wave")
+plt.grid()
+plt.show()
+```
+
+In @fig-sine we have a sine wave.
+````
+:::
+:::
+
+::: {.column width="45%"}
+
+
+::: {.callout}
+We can execute Python code _in situ_.
+
+```{python}
+#| label: fig-sine
+#| fig-cap: "A simple sine wave"
+#| fig-alt: "Graph of sine from 0 to 2π"
+
+import matplotlib.pyplot as plt
+import numpy as np
+
+plt.figure(figsize=(5, 3))
+x = np.linspace(0, 2 * np.pi, 100)
+y = np.sin(x)
+
+plt.plot(x, y)
+plt.title("Sine wave")
+plt.grid()
+plt.show()
+```
+
+In @fig-sine we have a sine wave.
+:::
+
+:::
+
+::::
+
+R and Julia are also available.
+
+
+## Graphics: Desmos
+
+
+The "share" feature in Desmos provides code.
+
+Modify to include a title for ADA compliance, and adjust image size.
+
+The rendered result includes a link to the Desmos page.
+
+:::{.callout style="font-size: 1.5em;"}
+```
+<iframe title="A function with a local maximum that is not a global maximum." 
+src="https://www.desmos.com/calculator/6zw11qui6c?embed" 
+width="800" height="300" style="border: 1px solid #ccc" frameborder=0>
+</iframe>
+```
+:::
+
+::: {.callout}
+<iframe title="A function with a local maximum that is not a global maximum." 
+src="https://www.desmos.com/calculator/6zw11qui6c?embed" 
+width="800" height="300" style="border: 1px solid #ccc" frameborder=0>
+</iframe>
+:::
+
+
+
+
+
+
+## A warning to ~~control freaks~~ LaTeX users
+
+By design, Markdown (and hence Quarto Markdown) doesn't facilitate the same level of control as LaTeX, expecially for HTML documents.
+
+- LaTeX users who rely on large numbers of specialized packages and custom commands will have to unlearn some (bad) habits.
+- Some constructions (eg fancy tables) are frustrating in Markdown.
+
+Remedies include:
+
+- Construct content to be as independent from formatting as possible.
+  
+  _"The default settings are there for a reason"_
+
+- Use conditional content.
+
+# Sample documents
+
+Code is available on my website.
+
+## Sample homework assignment 
+
+:::{style="font-size: 1.5em;"}
+```{.markdown include="sample_documents/homework.qmd" filename="homework.qmd"}
+```
+:::
+
+[HTML](sample_documents/homework.html){target="_blank"}
+[PDF](sample_documents/homework.pdf){target="_blank"}
+
+
+
+## This presentation
+
+:::{style="font-size: 1.5em;"}
+```{.md filename="2026_maa_presentation.qmd"}
+---
+title: "Accessible Course Materials with Quarto Markdown"
+author: "Paul T Allen"
+institute: "University of New Mexico - Taos"
+subtitle: "MAA Rocky Mountain Section Meeting, April 2026"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    chalkboard: true
+    smaller: true
+    scrollable: true
+    toc: true
+    toc-title: "Outline"
+    toc-depth: 1
+    code-line-numbers: false 
+    include-in-header:
+      text: |
+        <style>
+        .sourceCode {
+          border: none !important;
+          box-shadow: none !important;
+        }
+        </style>
+---
+
+# Goals & Motivations
+
+A bit about how I came to Quarto Markdown.
+
+## My technology goals
+
+Create classroom materials that...
+
+- are ADA accessible (per new mandates),
+  
+- can easily be posted to LMS (Canvas, in my case),
+  
+- can easily be printed (worksheets, quizzes, etc.),
+
+- have beautifully formatted math symbols (comparable to LaTeX), and
+
+- have nicely formatted graphics.
+
+A single framework that works for both
+
+- small daily documents (handouts, quizzes, homework assignments) and
+
+- larger projects (course packets, course websites).
+
+
+
+## My background
+
+I am...
+
+- a longtime LaTeX user, both for classroom materials and for scholarship. 
+
+- inclined towards open-source (and wary about getting locked into a proprietary framework).
+
+- comfortable with a range coding environments (from C to Python).
+
+But...
+
+- _I don't want to change or learn (any more than I have to)._
+
+- _I would rather be paddling than programming._
+
+## My route to Quarto
+
+Things I tried first, but ended up not using:
+
+- LaTeX tagging <https://people.clas.ufl.edu/jnowell/latex-accessibility/>
+  
+- Microsoft Word
+  
+- PreTeXt <https://pretextbook.org/>
+
+```
+:::
+
+## Websites & books
+
+Previous examples involve a single Quarto markdown file.
+
+Website and book projects involve multiple files:
+
+- a `.yml` file that provides the project structure and settings
+  
+- one `.qmd` file for each webpage/chapter
+
+For those who like to write lecture notes for your courses:
+
+- You can easily arrange for the entire project to at once render into a website and also a pdf.
+
+- If you don't have your access to a webserver, hosting on Github is straightforward. 
+
+# Workflow basics
+
+## What to download/install?
+
+- Quarto CLI <https://quarto.org/docs/get-started/>
+
+- A text editor. I use VS code, which has a Quarto extension.
+  
+  Alternatives include Jupyter Lab, RStudio, Emacs, Vim, Sublime, etc.
+
+- Python 3, if you want to use Python to generate graphics. 
+
+- LaTeX, if you want to render PDF documents.
+
+## How to run Quarto?
+
+- Create `.qmd` source file using your favorite text editor.
+
+- Render directly from command line
+  
+  :::{style="font-size: 1.5em;"}
+  ```
+    quarto render homework.qmd 
+  ```
+  :::{style="font-size: 1.5em;"}
+
+- VSCode has keyboard shortcuts for various Quarto commands.
+
+# Resources
+
+- <https://quarto.org/>
+
+  The Guide is especially useful.
+
+- <https://paultallen.github.io/quarto/>
+
+  Includes a link to this presentation, along with some sample documents.
+
+- Your favorite AI tool (probably) knows Quarto.
+
+_Thank you!_ 
+
+Questions?

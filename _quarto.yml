@@ -18,6 +18,33 @@ website:
         href: activities.qmd
       - text: "Contact"
         href: contact.qmd
+  sidebar:
+    - id: quarto
+      title: "Quarto for course materials"
+      style: "docked"
+      contents:
+        - quarto/index.qmd
+        - section: "Getting started"
+          contents:
+            - quarto/my_setup.qmd
+        - section: "Document templates"
+          contents:
+            - quarto/homework_template.qmd
+            - quarto/quiz_template.qmd
+        - section: "Code snippets"
+          contents:
+            - quarto/graphics_python.qmd
+            - quarto/graphics_desmos.qmd
+            - quarto/document_environments.qmd
+            - quarto/multiple_columns.qmd
+            - quarto/toggle_solutions.qmd
+            - quarto/tables.qmd
+        - section: "Books and websites"
+          contents:
+            - quarto/book_setup.qmd
+            - quarto/website_setup.qmd
+        - text: "2026 MAA presentation"
+          href: quarto/2026_maa_presentation.qmd
 
 format:
   html:
