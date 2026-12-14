@@ -29,7 +29,10 @@ You can view the latest draft here:
 
 - [Applications Calculus - Current Web Version (under development)](https://paultallen.github.io/math_1430/)
 
+## Randomness, Order, Chaos
+This curriculum, designed for the Math 1130 course at UNM-Taos, is currently under development. It will be deployed in the Spring 2027 semester.
 
+- _Link coming soon!_
 
 ## Other Projects
 
