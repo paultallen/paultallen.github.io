@@ -1,0 +1,778 @@
+[
+  {
+    "objectID": "curricula.html",
+    "href": "curricula.html",
+    "title": "Open Curricula",
+    "section": "",
+    "text": "Free, openly licensed curricula I have developed or am currently developing."
+  },
+  {
+    "objectID": "curricula.html#pre-algebra",
+    "href": "curricula.html#pre-algebra",
+    "title": "Open Curricula",
+    "section": "Pre-Algebra",
+    "text": "Pre-Algebra\nStarting in Spring 2027, we are using this curriculum at UNM-Taos for the Math 99 course. This curriculum is available both as a pdf workbook and also as a website that include solutions.\nPre-Algebra - Current Web Version\nPre-Algebra - Workbook (pdf)"
+  },
+  {
+    "objectID": "curricula.html#introductory-algebra",
+    "href": "curricula.html#introductory-algebra",
+    "title": "Open Curricula",
+    "section": "Introductory Algebra",
+    "text": "Introductory Algebra\nThe following curriculum is currently being used at UNM-Taos for the Math 100 course. This curriculum is available both as a pdf workbook and also as a website that includes solutions.\nIntroductory Algebra - Current Web Version\nIntroductory Algebra - Fall 2026 Workbook (pdf)"
+  },
+  {
+    "objectID": "curricula.html#college-algebra",
+    "href": "curricula.html#college-algebra",
+    "title": "Open Curricula",
+    "section": "College Algebra",
+    "text": "College Algebra\nA college-algebra curriculum, designed for the Math 1220 course at UNM-Taos, is currently under development. You can view the latest draft here:\n\nCollege Algebra - Current Web Version (under development)"
+  },
+  {
+    "objectID": "curricula.html#applications-calculus",
+    "href": "curricula.html#applications-calculus",
+    "title": "Open Curricula",
+    "section": "Applications Calculus",
+    "text": "Applications Calculus\nAn applications calculus curriculum, designed for the Math 1430 course at UNM, is currently under development. You can view the latest draft here:\n\nApplications Calculus - Current Web Version (under development)"
+  },
+  {
+    "objectID": "curricula.html#randomness-order-chaos",
+    "href": "curricula.html#randomness-order-chaos",
+    "title": "Open Curricula",
+    "section": "Randomness, Order, Chaos",
+    "text": "Randomness, Order, Chaos\nThis curriculum, designed for the Math 1130 course at UNM-Taos, is currently under development. It will be deployed in the Spring 2027 semester.\n\nLink coming soon!"
+  },
+  {
+    "objectID": "curricula.html#other-projects",
+    "href": "curricula.html#other-projects",
+    "title": "Open Curricula",
+    "section": "Other Projects",
+    "text": "Other Projects\n\nMath Practice A mobile-friendly site where students can drill themselves on basic addition, subtraction, multiplication, division.\nGlued tic-tac-toe A mobile-friendly site where you can play tic-tac-toe on a square with glued edges. Inspired by activities in Jeffrey Week’s book The Shape of Space."
+  },
+  {
+    "objectID": "curricula.html#quarto",
+    "href": "curricula.html#quarto",
+    "title": "Open Curricula",
+    "section": "Quarto",
+    "text": "Quarto\nI use Quarto markdown to develop course materials. The following page contains notes about my setup, a few templates, and code snippets.\n\nQuarto for course materials\n\nIn 2026, I gave a talk at the Rocky Mountain MAA regional meeting about using Quarto. Here are slides from that talk:\n\nAccessible Course Materials with Quarto Markdown"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Paul T Allen",
+    "section": "",
+    "text": "My primary professional identity is as a mathematics teacher. I love teaching mathematics and related subjects, and I love helping my students grow.\nI maintain a modest research agenda, studying geometric analysis and partial differential equations, and their applications to mathematical general relativity.\nWhen not teaching or doing mathematics, I enjoy being outdoors — hiking, paddling, gardening, and cross-country skiing."
+  },
+  {
+    "objectID": "quarto/document_environments.html",
+    "href": "quarto/document_environments.html",
+    "title": "Document environments",
+    "section": "",
+    "text": "The general framework is to wrap the content in a div (using triple-colon) and then use the label to indicate the type of object.\nWrapping the whole thing in a .callout div creates the nice border.\nIt seems to be important to leave a blank line before the div.\nSee Quarto Guide on cross-referencing for a list of possible types.\n\n\nHere is some code:\n:::{.callout}\n:::{#thm-product-rule}\n## Product Rule \n$$\n\\frac{d}{dx}\\left( f\\cdot g\\right) = \\frac{df}{dx} g + f\\frac{dg}{dx}.\n$$\n:::\n\n:::{.proof}\nLeft as an exercise to the interested reader.\n:::\n\nInduction and @thm-product-rule yields the following.\n\n:::{#cor-exponential}\nIf $k\\in \\mathbb N$ then \n$$\n\\frac{d}{dx} e^{kx} = k e^{kx}.\n$$\n:::\n:::\nAnd here is the corresponding output:\n\n\n\n\n\n\n\nTheorem 1 (Product Rule) \\[\n\\frac{d}{dx}\\left( f\\cdot g\\right) = \\frac{df}{dx} g + f\\frac{dg}{dx}.\n\\]\n\n\nProof. Left as an exercise to the interested reader.\n\nInduction and Theorem 1 yields the following.\n\nCorollary 1 If \\(k\\in \\mathbb N\\) then \\[\n\\frac{d}{dx} e^{kx} = k e^{kx}.\n\\]\n\n\n\n\n\n\n\nHere is some code:\n:::{.callout}\n:::{#exm-another-line}\nFind the $x$ intercept of the line $y = 4x - 6$.\n\n:::{.solution}\n\nWe set $y=0$ to obtain $0 = 4x - 6$.\n\nSolving for $x$ we find that $x = \\frac{3}{2}$.\n:::\n:::\n:::\nAnd here is the output:\n\n\n\n\n\n\n\nExample 1 Find the \\(x\\) intercept of the line \\(y = 4x - 6\\).\n\nSolution. We set \\(y=0\\) to obtain \\(0 = 4x - 6\\).\nSolving for \\(x\\) we find that \\(x = \\frac{3}{2}\\).\n\n\n\n\n\n\n\n\nFor this part, I didn’t wrap in a .callout.\nHere is the code:\n:::{#exr-frac-addition}\nCompute\n\na. $\\frac12 + \\frac23$\nb. $\\frac13 + \\frac14$\n:::\n\n:::{#exr-frac-multiplication}\nCompute\n\na. $\\frac12 \\times \\frac23$\nb. $\\frac13 \\times \\frac14$\n:::\n\n:::{#sol-frac-addition}\na. $1\\frac16$\nb. $\\frac{7}{12}$\n:::\n\n:::{#sol-frac-multiplication}\na. $\\frac13$\nb. $\\frac{1}{12}$\n:::\nHere is the corresponding output:\n\nExercise 1 Compute\n\n\\(\\frac12 + \\frac23\\)\n\\(\\frac13 + \\frac14\\)\n\n\n\nExercise 2 Compute\n\n\\(\\frac12 \\times \\frac23\\)\n\\(\\frac13 \\times \\frac14\\)\n\n\n\nSolution 1. \n\n\\(1\\frac16\\)\n\\(\\frac{7}{12}\\)\n\n\n\nSolution 2. \n\n\\(\\frac13\\)\n\\(\\frac{1}{12}\\)",
+    "crumbs": [
+      "Code snippets",
+      "Document environments"
+    ]
+  },
+  {
+    "objectID": "quarto/document_environments.html#theorems-and-proofs",
+    "href": "quarto/document_environments.html#theorems-and-proofs",
+    "title": "Document environments",
+    "section": "",
+    "text": "Here is some code:\n:::{.callout}\n:::{#thm-product-rule}\n## Product Rule \n$$\n\\frac{d}{dx}\\left( f\\cdot g\\right) = \\frac{df}{dx} g + f\\frac{dg}{dx}.\n$$\n:::\n\n:::{.proof}\nLeft as an exercise to the interested reader.\n:::\n\nInduction and @thm-product-rule yields the following.\n\n:::{#cor-exponential}\nIf $k\\in \\mathbb N$ then \n$$\n\\frac{d}{dx} e^{kx} = k e^{kx}.\n$$\n:::\n:::\nAnd here is the corresponding output:\n\n\n\n\n\n\n\nTheorem 1 (Product Rule) \\[\n\\frac{d}{dx}\\left( f\\cdot g\\right) = \\frac{df}{dx} g + f\\frac{dg}{dx}.\n\\]\n\n\nProof. Left as an exercise to the interested reader.\n\nInduction and Theorem 1 yields the following.\n\nCorollary 1 If \\(k\\in \\mathbb N\\) then \\[\n\\frac{d}{dx} e^{kx} = k e^{kx}.\n\\]",
+    "crumbs": [
+      "Code snippets",
+      "Document environments"
+    ]
+  },
+  {
+    "objectID": "quarto/document_environments.html#examples",
+    "href": "quarto/document_environments.html#examples",
+    "title": "Document environments",
+    "section": "",
+    "text": "Here is some code:\n:::{.callout}\n:::{#exm-another-line}\nFind the $x$ intercept of the line $y = 4x - 6$.\n\n:::{.solution}\n\nWe set $y=0$ to obtain $0 = 4x - 6$.\n\nSolving for $x$ we find that $x = \\frac{3}{2}$.\n:::\n:::\n:::\nAnd here is the output:\n\n\n\n\n\n\n\nExample 1 Find the \\(x\\) intercept of the line \\(y = 4x - 6\\).\n\nSolution. We set \\(y=0\\) to obtain \\(0 = 4x - 6\\).\nSolving for \\(x\\) we find that \\(x = \\frac{3}{2}\\).",
+    "crumbs": [
+      "Code snippets",
+      "Document environments"
+    ]
+  },
+  {
+    "objectID": "quarto/document_environments.html#exercises-and-solutions",
+    "href": "quarto/document_environments.html#exercises-and-solutions",
+    "title": "Document environments",
+    "section": "",
+    "text": "For this part, I didn’t wrap in a .callout.\nHere is the code:\n:::{#exr-frac-addition}\nCompute\n\na. $\\frac12 + \\frac23$\nb. $\\frac13 + \\frac14$\n:::\n\n:::{#exr-frac-multiplication}\nCompute\n\na. $\\frac12 \\times \\frac23$\nb. $\\frac13 \\times \\frac14$\n:::\n\n:::{#sol-frac-addition}\na. $1\\frac16$\nb. $\\frac{7}{12}$\n:::\n\n:::{#sol-frac-multiplication}\na. $\\frac13$\nb. $\\frac{1}{12}$\n:::\nHere is the corresponding output:\n\nExercise 1 Compute\n\n\\(\\frac12 + \\frac23\\)\n\\(\\frac13 + \\frac14\\)\n\n\n\nExercise 2 Compute\n\n\\(\\frac12 \\times \\frac23\\)\n\\(\\frac13 \\times \\frac14\\)\n\n\n\nSolution 1. \n\n\\(1\\frac16\\)\n\\(\\frac{7}{12}\\)\n\n\n\nSolution 2. \n\n\\(\\frac13\\)\n\\(\\frac{1}{12}\\)",
+    "crumbs": [
+      "Code snippets",
+      "Document environments"
+    ]
+  },
+  {
+    "objectID": "quarto/quiz_template.html",
+    "href": "quarto/quiz_template.html",
+    "title": "Quiz template",
+    "section": "",
+    "text": "Quiz template\nA simple quiz, with blank spaces for students to write their answers in the PDF version.\n\nQuiz HTML output\nQuiz PDF output\n\nHere is the source code.\n\n\nquiz.qmd\n\n---\ntoc: false\nnumber-sections: false\nformat-links: false\n\nformat:\n  html:\n    embed-resources: true\n\n  pdf: \n    geometry:\n    - margin = 0.75in\n    number-sections: false\n\njupyter: python3\necho: false\n---\n\n2026 Spring, Math 123\n\n# Quiz 1 - Linear Functions\n\n1. Sketch the graph of the function $f(x) = 3(x-2) + 6$. Find and label the $x$ and $y$ intercepts.\n```{=latex}\n\\vspace{2in}\n```\n\n2. Find the equation of the line whose graph is given below.\n```{python}\n#| fig-alt: \"A line passing through the points (1,5) and (7,2) on a coordinate plane with no tick marks\"\n#| fig-align: center\n\nimport matplotlib.pyplot as plt\nimport numpy as np\n\nfig, ax = plt.subplots(figsize=(3, 2))\n\nm = (2 - 5) / (7 - 1)\nb = 5 - m * 1\n\nx = np.linspace(-1, 12, 100)\ny = m * x + b\n\nax.plot(x, y, 'b-')\nax.plot([1, 7], [5, 2], 'ko', markersize=6)\n\nax.annotate('(1, 5)', xy=(1, 5), xytext=(1.3, 5.1), fontsize=11)\nax.annotate('(7, 2)', xy=(7, 2), xytext=(7.1, 2.1), fontsize=11)\n\nax.axhline(0, color='black', linewidth=0.8)\nax.axvline(0, color='black', linewidth=0.8)\n\nax.set_xticks([])\nax.set_yticks([])\n\nplt.tight_layout()\nplt.show()\n```\n```{=latex}\n\\vspace{2in}\n```",
+    "crumbs": [
+      "Document templates",
+      "Quiz template"
+    ]
+  },
+  {
+    "objectID": "quarto/index.html",
+    "href": "quarto/index.html",
+    "title": "Quarto for course materials",
+    "section": "",
+    "text": "I use Quarto to write the materials for my mathematics courses. One set of source files produces both a website and a printable PDF workbook. These pages collect what I’ve learned along the way: setup notes, templates, and code snippets.\nCaveat: I am not an expert in Quarto, typesetting, or programming. I use an AI agent to help me write my code.",
+    "crumbs": [
+      "Quarto for course materials"
+    ]
+  },
+  {
+    "objectID": "quarto/index.html#maa-presentation",
+    "href": "quarto/index.html#maa-presentation",
+    "title": "Quarto for course materials",
+    "section": "2026 MAA presentation",
+    "text": "2026 MAA presentation\nAccessible Course Materials with Quarto Markdown, Rocky Mountain Section Meeting of the MAA, April 2026.",
+    "crumbs": [
+      "Quarto for course materials"
+    ]
+  },
+  {
+    "objectID": "quarto/index.html#getting-started",
+    "href": "quarto/index.html#getting-started",
+    "title": "Quarto for course materials",
+    "section": "Getting started",
+    "text": "Getting started\n\nMy setup: what to install, and how I start a new document",
+    "crumbs": [
+      "Quarto for course materials"
+    ]
+  },
+  {
+    "objectID": "quarto/index.html#document-templates",
+    "href": "quarto/index.html#document-templates",
+    "title": "Quarto for course materials",
+    "section": "Document templates",
+    "text": "Document templates\n\nHomework template\nQuiz template",
+    "crumbs": [
+      "Quarto for course materials"
+    ]
+  },
+  {
+    "objectID": "quarto/index.html#code-snippets",
+    "href": "quarto/index.html#code-snippets",
+    "title": "Quarto for course materials",
+    "section": "Code snippets",
+    "text": "Code snippets\n\nGraphics with Python\nGraphics with Desmos\nDocument environments: theorems, examples, exercises\nMultiple columns\nShow/hide solutions\nTables",
+    "crumbs": [
+      "Quarto for course materials"
+    ]
+  },
+  {
+    "objectID": "quarto/index.html#books-and-websites",
+    "href": "quarto/index.html#books-and-websites",
+    "title": "Quarto for course materials",
+    "section": "Books and websites",
+    "text": "Books and websites\n\nBook websites: a website and a PDF from the same source, published with GitHub Pages\nWebsites: HTML-only sites",
+    "crumbs": [
+      "Quarto for course materials"
+    ]
+  },
+  {
+    "objectID": "quarto/index.html#courses-built-this-way",
+    "href": "quarto/index.html#courses-built-this-way",
+    "title": "Quarto for course materials",
+    "section": "Courses built this way",
+    "text": "Courses built this way\n\nIntroductory Algebra (Math 100)",
+    "crumbs": [
+      "Quarto for course materials"
+    ]
+  },
+  {
+    "objectID": "quarto/sample_documents/homework.html",
+    "href": "quarto/sample_documents/homework.html",
+    "title": "Homework 1 - Linear Functions",
+    "section": "",
+    "text": "2026 Spring, Math 123\n\nHomework 1 - Linear Functions\n\nSketch the graph of the function \\(f(x) = 3(x-2) + 6\\). Find and label the \\(x\\) and \\(y\\) intercepts.\nFind the equation of the line whose graph is given below."
+  },
+  {
+    "objectID": "quarto/toggle_solutions.html",
+    "href": "quarto/toggle_solutions.html",
+    "title": "Show/hide solutions",
+    "section": "",
+    "text": "Sometimes I want the solution to a problem available, but not immediately visible. In a course book, I usually want the solution to be collapsible on the website and completely absent from the printed workbook, where students do the work themselves.\n\n\nWrap a collapsed callout in a .content-visible div. The callout gives a tidy box with a clickable title, and unlike &lt;details&gt;, it can contain executable code cells, so a solution can include a plot.\n1. Find the $x$ intercept of the line $y = 4x - 6$.\n\n:::{.content-visible when-format=\"html\"}\n:::{.callout-tip collapse=\"true\" title=\"Solutions\"}\nSet $y = 0$ to obtain $0 = 4x - 6$, so $x = \\frac{3}{2}$.\n:::\n:::\nHere is the HTML output. Click on the title to expand the solution.\n\nFind the \\(x\\) intercept of the line \\(y = 4x - 6\\).\n\n\n\n\n\n\n\nTipSolutions\n\n\n\n\n\nSet \\(y = 0\\) to obtain \\(0 = 4x - 6\\), so \\(x = \\frac{3}{2}\\).\n\n\n\nI put one solutions callout after each group of problems, rather than one per problem.\n\n\n\nLeave off the .content-visible wrapper. The callout is collapsed on the website and printed open in the PDF.\n:::{.callout collapse=\"true\"}\n## Solution\n\nHere is the content of the problem solution, visible in PDF output, and surrounded by a nice box.\n:::\nHere is the HTML output:\n\n\n\n\n\n\nNoneSolution\n\n\n\n\n\nHere is the content of the problem solution, visible in PDF output, and surrounded by a nice box.\n\n\n\n\n\n\nAn HTML &lt;details&gt; element also toggles. It is lighter weight, but it can’t hold code cells, and it has no box around it.\n&lt;details&gt;\n&lt;summary&gt;Solution&lt;/summary&gt;\nHere is the content of the problem solution.\n&lt;/details&gt;\nHere is the HTML output:\n\n\nSolution\n\nHere is the content of the problem solution.",
+    "crumbs": [
+      "Code snippets",
+      "Show/hide solutions"
+    ]
+  },
+  {
+    "objectID": "quarto/toggle_solutions.html#collapsible-in-html-hidden-in-pdf-my-default",
+    "href": "quarto/toggle_solutions.html#collapsible-in-html-hidden-in-pdf-my-default",
+    "title": "Show/hide solutions",
+    "section": "",
+    "text": "Wrap a collapsed callout in a .content-visible div. The callout gives a tidy box with a clickable title, and unlike &lt;details&gt;, it can contain executable code cells, so a solution can include a plot.\n1. Find the $x$ intercept of the line $y = 4x - 6$.\n\n:::{.content-visible when-format=\"html\"}\n:::{.callout-tip collapse=\"true\" title=\"Solutions\"}\nSet $y = 0$ to obtain $0 = 4x - 6$, so $x = \\frac{3}{2}$.\n:::\n:::\nHere is the HTML output. Click on the title to expand the solution.\n\nFind the \\(x\\) intercept of the line \\(y = 4x - 6\\).\n\n\n\n\n\n\n\nTipSolutions\n\n\n\n\n\nSet \\(y = 0\\) to obtain \\(0 = 4x - 6\\), so \\(x = \\frac{3}{2}\\).\n\n\n\nI put one solutions callout after each group of problems, rather than one per problem.",
+    "crumbs": [
+      "Code snippets",
+      "Show/hide solutions"
+    ]
+  },
+  {
+    "objectID": "quarto/toggle_solutions.html#collapsible-in-html-visible-in-pdf",
+    "href": "quarto/toggle_solutions.html#collapsible-in-html-visible-in-pdf",
+    "title": "Show/hide solutions",
+    "section": "",
+    "text": "Leave off the .content-visible wrapper. The callout is collapsed on the website and printed open in the PDF.\n:::{.callout collapse=\"true\"}\n## Solution\n\nHere is the content of the problem solution, visible in PDF output, and surrounded by a nice box.\n:::\nHere is the HTML output:\n\n\n\n\n\n\nNoneSolution\n\n\n\n\n\nHere is the content of the problem solution, visible in PDF output, and surrounded by a nice box.",
+    "crumbs": [
+      "Code snippets",
+      "Show/hide solutions"
+    ]
+  },
+  {
+    "objectID": "quarto/toggle_solutions.html#using-details",
+    "href": "quarto/toggle_solutions.html#using-details",
+    "title": "Show/hide solutions",
+    "section": "",
+    "text": "An HTML &lt;details&gt; element also toggles. It is lighter weight, but it can’t hold code cells, and it has no box around it.\n&lt;details&gt;\n&lt;summary&gt;Solution&lt;/summary&gt;\nHere is the content of the problem solution.\n&lt;/details&gt;\nHere is the HTML output:\n\n\nSolution\n\nHere is the content of the problem solution.",
+    "crumbs": [
+      "Code snippets",
+      "Show/hide solutions"
+    ]
+  },
+  {
+    "objectID": "quarto/graphics_desmos.html",
+    "href": "quarto/graphics_desmos.html",
+    "title": "Graphics with Desmos",
+    "section": "",
+    "text": "The “share” feature in Desmos provides basic code, but it needs to be modified to include a title.\nYou can also change the width/height of the graphic in the code.\nThe rendered result includes a link to the Desmos page!\nPut the iframe inside a centered div to center the graphic.\nWrap the whole thing in a Figure div so that you can cross-reference it.\nThe code below only renders with html output. If you want to render both html and pdf, then use conditional output: with the fancy iframe for html, and a static image file (which Desmos will generate for you) in the pdf case.\n\n\n\n\n::: {#fig-desmos}\n::: {.text-center}\n&lt;iframe title=\"A function with a local maximum that is not a global maximum.\" \nsrc=\"https://www.desmos.com/calculator/6zw11qui6c?embed\" \nwidth=\"500\" height=\"300\" style=\"border: 1px solid #ccc\" frameborder=0&gt;\n&lt;/iframe&gt;\n:::\nA function with a local maximum that is not a global maximum.\n:::\nHere is the result.\n\n\n\n\n\n\n\n\n\nFigure 1: A function with a local maximum that is not a global maximum.",
+    "crumbs": [
+      "Code snippets",
+      "Graphics with Desmos"
+    ]
+  },
+  {
+    "objectID": "quarto/graphics_desmos.html#notes",
+    "href": "quarto/graphics_desmos.html#notes",
+    "title": "Graphics with Desmos",
+    "section": "",
+    "text": "The “share” feature in Desmos provides basic code, but it needs to be modified to include a title.\nYou can also change the width/height of the graphic in the code.\nThe rendered result includes a link to the Desmos page!\nPut the iframe inside a centered div to center the graphic.\nWrap the whole thing in a Figure div so that you can cross-reference it.\nThe code below only renders with html output. If you want to render both html and pdf, then use conditional output: with the fancy iframe for html, and a static image file (which Desmos will generate for you) in the pdf case.",
+    "crumbs": [
+      "Code snippets",
+      "Graphics with Desmos"
+    ]
+  },
+  {
+    "objectID": "quarto/graphics_desmos.html#sample-code-for-html-output",
+    "href": "quarto/graphics_desmos.html#sample-code-for-html-output",
+    "title": "Graphics with Desmos",
+    "section": "",
+    "text": "::: {#fig-desmos}\n::: {.text-center}\n&lt;iframe title=\"A function with a local maximum that is not a global maximum.\" \nsrc=\"https://www.desmos.com/calculator/6zw11qui6c?embed\" \nwidth=\"500\" height=\"300\" style=\"border: 1px solid #ccc\" frameborder=0&gt;\n&lt;/iframe&gt;\n:::\nA function with a local maximum that is not a global maximum.\n:::\nHere is the result.\n\n\n\n\n\n\n\n\n\nFigure 1: A function with a local maximum that is not a global maximum.",
+    "crumbs": [
+      "Code snippets",
+      "Graphics with Desmos"
+    ]
+  },
+  {
+    "objectID": "quarto/2026_maa_presentation.html#my-technology-goals",
+    "href": "quarto/2026_maa_presentation.html#my-technology-goals",
+    "title": "Accessible Course Materials with Quarto Markdown",
+    "section": "My technology goals",
+    "text": "My technology goals\nCreate classroom materials that…\n\nare ADA accessible (per new mandates),\ncan easily be posted to LMS (Canvas, in my case),\ncan easily be printed (worksheets, quizzes, etc.),\nhave beautifully formatted math symbols (comparable to LaTeX), and\nhave nicely formatted graphics.\n\nA single framework that works for both\n\nsmall daily documents (handouts, quizzes, homework assignments) and\nlarger projects (course packets, course websites).",
+    "crumbs": [
+      "2026 MAA presentation"
+    ]
+  },
+  {
+    "objectID": "quarto/2026_maa_presentation.html#my-background",
+    "href": "quarto/2026_maa_presentation.html#my-background",
+    "title": "Accessible Course Materials with Quarto Markdown",
+    "section": "My background",
+    "text": "My background\nI am…\n\na longtime LaTeX user, both for classroom materials and for scholarship.\ninclined towards open-source (and wary about getting locked into a proprietary framework).\ncomfortable with a range coding environments (from C to Python).\n\nBut…\n\nI don’t want to change or learn (any more than I have to).\nI would rather be paddling than programming.",
+    "crumbs": [
+      "2026 MAA presentation"
+    ]
+  },
+  {
+    "objectID": "quarto/2026_maa_presentation.html#my-route-to-quarto",
+    "href": "quarto/2026_maa_presentation.html#my-route-to-quarto",
+    "title": "Accessible Course Materials with Quarto Markdown",
+    "section": "My route to Quarto",
+    "text": "My route to Quarto\nThings I tried first, but ended up not using:\n\nLaTeX tagging https://people.clas.ufl.edu/jnowell/latex-accessibility/\nMicrosoft Word\nPreTeXt https://pretextbook.org/",
+    "crumbs": [
+      "2026 MAA presentation"
+    ]
+  },
+  {
+    "objectID": "quarto/2026_maa_presentation.html#the-quarto-workflow",
+    "href": "quarto/2026_maa_presentation.html#the-quarto-workflow",
+    "title": "Accessible Course Materials with Quarto Markdown",
+    "section": "The Quarto workflow",
+    "text": "The Quarto workflow\n\n\n\n\n\n\n%%{init: {'themeVariables': {'fontSize': '25px'}}}%%\nflowchart LR\n    Source[\"**Source Code**&lt;br&gt;Quarto markdown file\"] --&gt; Render[\"**Render**&lt;br&gt;via Pandoc\"]\n    Render --&gt; HTML[\"**HTML output**&lt;br&gt;ADA accesssible\"]\n    Render --&gt; PDF[\"**PDF output**&lt;br&gt;for printing (via LaTeX)\"]\n    Render --&gt; Other[\"**Many other formats**\"]",
+    "crumbs": [
+      "2026 MAA presentation"
+    ]
+  },
+  {
+    "objectID": "quarto/2026_maa_presentation.html#markdown-and-quarto-markdown",
+    "href": "quarto/2026_maa_presentation.html#markdown-and-quarto-markdown",
+    "title": "Accessible Course Materials with Quarto Markdown",
+    "section": "Markdown and Quarto Markdown",
+    "text": "Markdown and Quarto Markdown\n\n\n\n\n\n\n# Markdown\nMarkdown is a lightweight markup language with simple formatting symbols.\n\n## Markdown flavors\nThe original Markdown specification left many details ambiguous. Developers have created extensions and variants, eg GitHub Flavored Markdown and Pandoc Markdown.\n\n## Quarto markdown\nQuarto markdown is built on Pandoc Markdown. Important features include executable code chunks and cross-referencing. \nOutput formats including HTML files, PDF files, revealjs presentations, and websites.\n\n\n\n\n\n\n\n\n\nMarkdown\n\nMarkdown is a lightweight markup language with simple formatting symbols.\n\nMarkdown flavors\n\nThe original Markdown specification left many details ambiguous. Developers have created extensions and variants, eg GitHub Flavored Markdown and Pandoc Markdown.\n\nQuarto markdown\n\nQuarto markdown is built on Pandoc Markdown. Key features include executable code chunks and cross-referencing. Output formats include HTML files, PDF files, revealjs presentations, and websites.",
+    "crumbs": [
+      "2026 MAA presentation"
+    ]
+  },
+  {
+    "objectID": "quarto/2026_maa_presentation.html#simple-markdown-formatting",
+    "href": "quarto/2026_maa_presentation.html#simple-markdown-formatting",
+    "title": "Accessible Course Materials with Quarto Markdown",
+    "section": "Simple markdown formatting",
+    "text": "Simple markdown formatting\n\n\n\n\n\n\n1. Pine trees are common across the southern Rocky Mountains.\n\n2. Pines in found in Taos County include\n   - the **Piñon pine**, \n   - the _Pondarosa pine_, and\n   - the [Rocky Mountain Bristlecone (Wikipedia)](https://en.wikipedia.org/wiki/Pinus_aristata)\n\n\n\n\n\n\n\n\n\nPine trees are common across the southern Rocky Mountains.\nPines in found in Taos County include\n\nthe Piñon pine,\nthe Pondarosa pine, and\nthe Rocky Mountain Bristlecone (Wikipedia)\n\n\n\n\n\n\nBut what about mathematics?",
+    "crumbs": [
+      "2026 MAA presentation"
+    ]
+  },
+  {
+    "objectID": "quarto/2026_maa_presentation.html#inline-and-displayed-mathematics",
+    "href": "quarto/2026_maa_presentation.html#inline-and-displayed-mathematics",
+    "title": "Accessible Course Materials with Quarto Markdown",
+    "section": "Inline and displayed mathematics",
+    "text": "Inline and displayed mathematics\n\n\n\n\n\n\nGiven reasonable functions $f$ and $g$, we have\n\n$$\n\\int f\\,dg = fg - \\int g\\,df.\n$${#eq-ibp}\n\nTry applying @eq-ibp to the functions \n$f(x) = \\cos(x)$ \nand\n$g(x) = 2x$.\n\n\n\n\n\n\n\n\nGiven reasonable functions \\(f\\) and \\(g\\), we have\n\\[\n\\int f\\,dg = fg - \\int g\\,df.\n\\tag{1}\\]\nTry applying Equation 1 to the functions \\(f(x) = \\cos(x)\\) and \\(g(x) = 2x\\).\n\n\n\n\nCustom LaTeX macros are easy to include.\n\nhttps://quarto.org/docs/authoring/markdown-basics.html#equations\nhttps://quarto.org/docs/authoring/cross-references.html#equations",
+    "crumbs": [
+      "2026 MAA presentation"
+    ]
+  },
+  {
+    "objectID": "quarto/2026_maa_presentation.html#formatted-displayed-mathematics",
+    "href": "quarto/2026_maa_presentation.html#formatted-displayed-mathematics",
+    "title": "Accessible Course Materials with Quarto Markdown",
+    "section": "Formatted displayed mathematics",
+    "text": "Formatted displayed mathematics\n\n\n\n\n\n\nWe compute using the chain rule \n$$\n\\begin{aligned}\n\\frac{d}{dx}\\left( \n  \\frac{1}{\\sqrt{1-x^2}}\\right)\n&= \\frac{d}{dx}\\left( (1-x^2)^{-1/2} \\right)\n\\\\[10pt]\n&= \\left(-\\frac12\\right) \n  (1-x^2)^{-3/2}(-2x)\n\\\\[10pt]\n&= \\frac{x}{(1-x^2)^{3/2}}\n\\end{aligned}\n$$\n\n\n\n\n\n\n\n\nWe compute using the chain rule \\[\n\\begin{aligned}\n\\frac{d}{dx}\\left( \\frac{1}{\\sqrt{1-x^2}}\\right)\n&= \\frac{d}{dx}\\left( (1-x^2)^{-1/2} \\right)\n\\\\[10pt]\n&= \\left(-\\frac12\\right) (1-x^2)^{-3/2}(-2x)\n\\\\[10pt]\n&= \\frac{x}{(1-x^2)^{3/2}}\n\\end{aligned}\n\\]",
+    "crumbs": [
+      "2026 MAA presentation"
+    ]
+  },
+  {
+    "objectID": "quarto/2026_maa_presentation.html#theorems-and-proofs",
+    "href": "quarto/2026_maa_presentation.html#theorems-and-proofs",
+    "title": "Accessible Course Materials with Quarto Markdown",
+    "section": "Theorems and proofs",
+    "text": "Theorems and proofs\n\n\n\n\n\n\n:::{#thm-product-rule}\n## Product Rule \n$$\n\\frac{d}{dx}\\left( f\\cdot g\\right) = \\frac{df}{dx} g + f\\frac{dg}{dx}.\n$$\n:::\n\n:::{.proof}\nLeft as an exercise to the interested reader.\n:::\n\nInduction and @thm-product-rule yields the following.\n\n:::{#cor-exponential}\nIf $k\\in \\mathbb N$ then \n$$\n\\frac{d}{dx} e^{kx} = k e^{kx}.\n$$\n:::\n\n\n\n\n\n\n\n\n\nTheorem 1 (Product Rule) \\[\n\\frac{d}{dx}\\left( f\\cdot g\\right) = \\frac{df}{dx} g + f\\frac{dg}{dx}.\n\\]\n\n\nProof. Left as an exercise to the interested reader.\n\nInduction and Theorem 1 yields the following.\n\nCorollary 1 If \\(k\\in \\mathbb N\\) then \\[\n\\frac{d}{dx} e^{kx} = k e^{kx}.\n\\]\n\n\n\n\n\nCustomization is more difficult than in LaTeX, but all the basics are there: Definition, Lemma, Proposition, Theorem, Corollary, Proof, Remark, Example, Exercise, Solution,…\n\nhttps://quarto.org/docs/authoring/cross-references.html#theorems-and-proofs",
+    "crumbs": [
+      "2026 MAA presentation"
+    ]
+  },
+  {
+    "objectID": "quarto/2026_maa_presentation.html#graphics-python",
+    "href": "quarto/2026_maa_presentation.html#graphics-python",
+    "title": "Accessible Course Materials with Quarto Markdown",
+    "section": "Graphics: Python",
+    "text": "Graphics: Python\n\n\n\n\n\n\nWe can execute Python code _in situ_.\n\n```{python}\n#| label: fig-sine\n#| fig-cap: \"A simple sine wave\"\n#| fig-alt: \"Graph of sine from 0 to 2π\"\n\nimport matplotlib.pyplot as plt\nimport numpy as np\n\nplt.figure(figsize=(5, 3))\nx = np.linspace(0, 2 * np.pi, 100)\ny = np.sin(x)\n\nplt.plot(x, y)\nplt.title(\"Sine wave\")\nplt.grid()\nplt.show()\n```\n\nIn @fig-sine we have a sine wave.\n\n\n\n\n\n\n\n\nWe can execute Python code in situ.\n\n\n\n\n\n\n\n\nFigure 1: A simple sine wave\n\n\n\n\n\nIn Figure 1 we have a sine wave.\n\n\n\n\nR and Julia are also available.",
+    "crumbs": [
+      "2026 MAA presentation"
+    ]
+  },
+  {
+    "objectID": "quarto/2026_maa_presentation.html#graphics-desmos",
+    "href": "quarto/2026_maa_presentation.html#graphics-desmos",
+    "title": "Accessible Course Materials with Quarto Markdown",
+    "section": "Graphics: Desmos",
+    "text": "Graphics: Desmos\nThe “share” feature in Desmos provides code.\nModify to include a title for ADA compliance, and adjust image size.\nThe rendered result includes a link to the Desmos page.\n\n\n\n\n&lt;iframe title=\"A function with a local maximum that is not a global maximum.\" \nsrc=\"https://www.desmos.com/calculator/6zw11qui6c?embed\" \nwidth=\"800\" height=\"300\" style=\"border: 1px solid #ccc\" frameborder=0&gt;\n&lt;/iframe&gt;",
+    "crumbs": [
+      "2026 MAA presentation"
+    ]
+  },
+  {
+    "objectID": "quarto/2026_maa_presentation.html#a-warning-to-control-freaks-latex-users",
+    "href": "quarto/2026_maa_presentation.html#a-warning-to-control-freaks-latex-users",
+    "title": "Accessible Course Materials with Quarto Markdown",
+    "section": "A warning to control freaks LaTeX users",
+    "text": "A warning to control freaks LaTeX users\nBy design, Markdown (and hence Quarto Markdown) doesn’t facilitate the same level of control as LaTeX, expecially for HTML documents.\n\nLaTeX users who rely on large numbers of specialized packages and custom commands will have to unlearn some (bad) habits.\nSome constructions (eg fancy tables) are frustrating in Markdown.\n\nRemedies include:\n\nConstruct content to be as independent from formatting as possible.\n“The default settings are there for a reason”\nUse conditional content.",
+    "crumbs": [
+      "2026 MAA presentation"
+    ]
+  },
+  {
+    "objectID": "quarto/2026_maa_presentation.html#sample-homework-assignment",
+    "href": "quarto/2026_maa_presentation.html#sample-homework-assignment",
+    "title": "Accessible Course Materials with Quarto Markdown",
+    "section": "Sample homework assignment",
+    "text": "Sample homework assignment\n\n\n\nhomework.qmd\n\n---\ntoc: false\nnumber-sections: false\nformat-links: false\n\nformat:\n  html:\n    embed-resources: true\n\n  pdf: \n    geometry:\n    - margin = 0.75in\n    number-sections: false\n\njupyter: python3\necho: false\n---\n\n2026 Spring, Math 123\n\n# Homework 1 - Linear Functions\n\n1. Sketch the graph of the function $f(x) = 3(x-2) + 6$. Find and label the $x$ and $y$ intercepts.\n\n2. Find the equation of the line whose graph is given below.\n\n```{python}\n#| fig-alt: \"A line passing through the points (1,5) and (7,2) on a coordinate plane with no tick marks\"\n#| fig-align: center\n\nimport matplotlib.pyplot as plt\nimport numpy as np\n\nfig, ax = plt.subplots(figsize=(4, 3))\n\nm = (2 - 5) / (7 - 1)\nb = 5 - m * 1\n\nx = np.linspace(-1, 12, 100)\ny = m * x + b\n\nax.plot(x, y, 'b-')\nax.plot([1, 7], [5, 2], 'ko', markersize=6)\n\nax.annotate('(1, 5)', xy=(1, 5), xytext=(1.3, 5.1), fontsize=11)\nax.annotate('(7, 2)', xy=(7, 2), xytext=(7.1, 2.1), fontsize=11)\n\nax.axhline(0, color='black', linewidth=0.8)\nax.axvline(0, color='black', linewidth=0.8)\n\nax.set_xticks([])\nax.set_yticks([])\n\nplt.tight_layout()\nplt.show()\n```\n\n\nHTML PDF",
+    "crumbs": [
+      "2026 MAA presentation"
+    ]
+  },
+  {
+    "objectID": "quarto/2026_maa_presentation.html#this-presentation",
+    "href": "quarto/2026_maa_presentation.html#this-presentation",
+    "title": "Accessible Course Materials with Quarto Markdown",
+    "section": "This presentation",
+    "text": "This presentation\n\n\n\n2026_maa_presentation.qmd\n\n---\ntitle: \"Accessible Course Materials with Quarto Markdown\"\nauthor: \"Paul T Allen\"\ninstitute: \"University of New Mexico - Taos\"\nsubtitle: \"MAA Rocky Mountain Section Meeting, April 2026\"\nformat:\n  revealjs:\n    theme: simple\n    slide-number: true\n    chalkboard: true\n    smaller: true\n    scrollable: true\n    toc: true\n    toc-title: \"Outline\"\n    toc-depth: 1\n    code-line-numbers: false \n    include-in-header:\n      text: |\n        &lt;style&gt;\n        .sourceCode {\n          border: none !important;\n          box-shadow: none !important;\n        }\n        &lt;/style&gt;\n---\n\n# Goals & Motivations\n\nA bit about how I came to Quarto Markdown.\n\n## My technology goals\n\nCreate classroom materials that...\n\n- are ADA accessible (per new mandates),\n  \n- can easily be posted to LMS (Canvas, in my case),\n  \n- can easily be printed (worksheets, quizzes, etc.),\n\n- have beautifully formatted math symbols (comparable to LaTeX), and\n\n- have nicely formatted graphics.\n\nA single framework that works for both\n\n- small daily documents (handouts, quizzes, homework assignments) and\n\n- larger projects (course packets, course websites).\n\n\n\n## My background\n\nI am...\n\n- a longtime LaTeX user, both for classroom materials and for scholarship. \n\n- inclined towards open-source (and wary about getting locked into a proprietary framework).\n\n- comfortable with a range coding environments (from C to Python).\n\nBut...\n\n- _I don't want to change or learn (any more than I have to)._\n\n- _I would rather be paddling than programming._\n\n## My route to Quarto\n\nThings I tried first, but ended up not using:\n\n- LaTeX tagging &lt;https://people.clas.ufl.edu/jnowell/latex-accessibility/&gt;\n  \n- Microsoft Word\n  \n- PreTeXt &lt;https://pretextbook.org/&gt;",
+    "crumbs": [
+      "2026 MAA presentation"
+    ]
+  },
+  {
+    "objectID": "quarto/2026_maa_presentation.html#websites-books",
+    "href": "quarto/2026_maa_presentation.html#websites-books",
+    "title": "Accessible Course Materials with Quarto Markdown",
+    "section": "Websites & books",
+    "text": "Websites & books\nPrevious examples involve a single Quarto markdown file.\nWebsite and book projects involve multiple files:\n\na .yml file that provides the project structure and settings\none .qmd file for each webpage/chapter\n\nFor those who like to write lecture notes for your courses:\n\nYou can easily arrange for the entire project to at once render into a website and also a pdf.\nIf you don’t have your access to a webserver, hosting on Github is straightforward.",
+    "crumbs": [
+      "2026 MAA presentation"
+    ]
+  },
+  {
+    "objectID": "quarto/2026_maa_presentation.html#what-to-downloadinstall",
+    "href": "quarto/2026_maa_presentation.html#what-to-downloadinstall",
+    "title": "Accessible Course Materials with Quarto Markdown",
+    "section": "What to download/install?",
+    "text": "What to download/install?\n\nQuarto CLI https://quarto.org/docs/get-started/\nA text editor. I use VS code, which has a Quarto extension.\nAlternatives include Jupyter Lab, RStudio, Emacs, Vim, Sublime, etc.\nPython 3, if you want to use Python to generate graphics.\nLaTeX, if you want to render PDF documents.",
+    "crumbs": [
+      "2026 MAA presentation"
+    ]
+  },
+  {
+    "objectID": "quarto/2026_maa_presentation.html#how-to-run-quarto",
+    "href": "quarto/2026_maa_presentation.html#how-to-run-quarto",
+    "title": "Accessible Course Materials with Quarto Markdown",
+    "section": "How to run Quarto?",
+    "text": "How to run Quarto?\n\nCreate .qmd source file using your favorite text editor.\nRender directly from command line\n\n  quarto render homework.qmd \n\n\n\n\nVSCode has keyboard shortcuts for various Quarto commands.",
+    "crumbs": [
+      "2026 MAA presentation"
+    ]
+  },
+  {
+    "objectID": "quarto/my_setup.html",
+    "href": "quarto/my_setup.html",
+    "title": "My setup",
+    "section": "",
+    "text": "I’m using a Mac, and I downloaded/installed the following:\n\nI’m using Visual Studio Code for my text editor: https://code.visualstudio.com/download\nI use Python to generate graphics. I’m a simple guy, and I used Anaconda to install Python 3. (This caused me a little bit of grief later on, when I had to tell Quarto which interpreter to use.) https://www.anaconda.com/download\nAnd of course, it is necessary to download Quarto. https://quarto.org/docs/get-started/\nAlso, the Quarto VS Code extension. https://marketplace.visualstudio.com/items?itemName=quarto.quarto\n\n\n\n\nWith all these things installed, I typically get started as follows:\n\nFrom VS Code, I select “New Window”.\nIn the new window, I select “Open” and open the folder I want to work in (creating a new folder if needed).\nNow I have my workspace up and running. I can create a new document with “New Text File” (CMD+N), saving it as filename.qmd",
+    "crumbs": [
+      "Getting started",
+      "My setup"
+    ]
+  },
+  {
+    "objectID": "quarto/my_setup.html#what-to-downloadinstall",
+    "href": "quarto/my_setup.html#what-to-downloadinstall",
+    "title": "My setup",
+    "section": "",
+    "text": "I’m using a Mac, and I downloaded/installed the following:\n\nI’m using Visual Studio Code for my text editor: https://code.visualstudio.com/download\nI use Python to generate graphics. I’m a simple guy, and I used Anaconda to install Python 3. (This caused me a little bit of grief later on, when I had to tell Quarto which interpreter to use.) https://www.anaconda.com/download\nAnd of course, it is necessary to download Quarto. https://quarto.org/docs/get-started/\nAlso, the Quarto VS Code extension. https://marketplace.visualstudio.com/items?itemName=quarto.quarto",
+    "crumbs": [
+      "Getting started",
+      "My setup"
+    ]
+  },
+  {
+    "objectID": "quarto/my_setup.html#how-to-start-a-new-document",
+    "href": "quarto/my_setup.html#how-to-start-a-new-document",
+    "title": "My setup",
+    "section": "",
+    "text": "With all these things installed, I typically get started as follows:\n\nFrom VS Code, I select “New Window”.\nIn the new window, I select “Open” and open the folder I want to work in (creating a new folder if needed).\nNow I have my workspace up and running. I can create a new document with “New Text File” (CMD+N), saving it as filename.qmd",
+    "crumbs": [
+      "Getting started",
+      "My setup"
+    ]
+  },
+  {
+    "objectID": "trajectory.html",
+    "href": "trajectory.html",
+    "title": "Professional Trajectory",
+    "section": "",
+    "text": "2024-present: Assistant Professor of Mathematics.\n\n\n\n\n\n2024-present: I am currently on leave from Lewis & Clark College.\n2016: Granted tenure and promoted to Associate Professor.\n2016: Teaching Fellow for the Teaching Effectiveness Program.\n2014: Honored as the Teacher of the Year.\n2010: Joined the Mathematical Sciences Department as an Assistant Professor of Mathematics.\n\n\n\n\n\n2009: Assistant Professor of Mathematics.\n\n\n\n\n\n2007-2008: Postdoctoral researcher."
+  },
+  {
+    "objectID": "trajectory.html#academic-positions",
+    "href": "trajectory.html#academic-positions",
+    "title": "Professional Trajectory",
+    "section": "",
+    "text": "2024-present: Assistant Professor of Mathematics.\n\n\n\n\n\n2024-present: I am currently on leave from Lewis & Clark College.\n2016: Granted tenure and promoted to Associate Professor.\n2016: Teaching Fellow for the Teaching Effectiveness Program.\n2014: Honored as the Teacher of the Year.\n2010: Joined the Mathematical Sciences Department as an Assistant Professor of Mathematics.\n\n\n\n\n\n2009: Assistant Professor of Mathematics.\n\n\n\n\n\n2007-2008: Postdoctoral researcher."
+  },
+  {
+    "objectID": "trajectory.html#education",
+    "href": "trajectory.html#education",
+    "title": "Professional Trajectory",
+    "section": "Education",
+    "text": "Education\n\nUniversity of Oregon\n\n2007: Ph.D. in Mathematics; thesis supervised by James Isenberg.\n2003: M.S. in Mathematics.\n\n\n\nUniversity of Puget Sound\n\n2001: Bachelor degree with majors in Mathematics and Physics.\nCum laude; honors in both Mathematics and Physics."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact Information",
+    "section": "",
+    "text": "Paul T Allen\nSTEM Department, MSC 12 7250\nUniversity of New Mexico - Taos\n1157 County Road 110\nRanchos De Taos, NM 87557 USA\npaultallen@unm.edu"
+  },
+  {
+    "objectID": "contact.html#university-of-new-mexico---taos",
+    "href": "contact.html#university-of-new-mexico---taos",
+    "title": "Contact Information",
+    "section": "",
+    "text": "Paul T Allen\nSTEM Department, MSC 12 7250\nUniversity of New Mexico - Taos\n1157 County Road 110\nRanchos De Taos, NM 87557 USA\npaultallen@unm.edu"
+  },
+  {
+    "objectID": "contact.html#lewis-clark-college",
+    "href": "contact.html#lewis-clark-college",
+    "title": "Contact Information",
+    "section": "Lewis & Clark College",
+    "text": "Lewis & Clark College\nPaul T Allen\nDepartment of Mathematical Sciences, MSC 110\nLewis and Clark College\n615 S. Palatine Hill Road\nPortland, OR 97219 USA\nptallen@lclark.edu"
+  },
+  {
+    "objectID": "activities.html",
+    "href": "activities.html",
+    "title": "Professional Activities",
+    "section": "",
+    "text": "For scholarship-related activities see the Scholarship page."
+  },
+  {
+    "objectID": "activities.html#university-of-new-mexico---taos",
+    "href": "activities.html#university-of-new-mexico---taos",
+    "title": "Professional Activities",
+    "section": "University of New Mexico - Taos",
+    "text": "University of New Mexico - Taos\nFormal service:\n\n2024-present: I serve as the math representative to the UNM-Taos Curriculum Committee\n2025: I served as the faculty representative on the search committee that ultimately hired Pilar Robledo to be the Director of the UNM-Taos Center for Academic Success and Achievement.\n2025-present: I serve as the Vice President of the UNM-Taos Faculty Council.\n2026-present: I am one of two UNM-Taos faculty senators elected to the UNM Faculty Senate. As part of these duties, I serve on the Branch Community Colleges Council.\n2026-present: I serve as the Branch Campus representative on the Campus Development Advisory Committee.\n\nInformal service:\n\n2026-present: I am working with UNM-Taos testing center staff to improve workflow for students with testing accommodations.\n2025-present: I have assisted with the UNM-Taos Kickstarter II grant.\n2025-present: I have initiated an effort to coordinate messaging from mathematics faculty & advising staff regarding mathematics pathways for students, and have created materials to help with advising.\n\nProfessional development:\n\n2024-2025: I participated in monthly Math Department professional development activities, and participated in the campus-wide Escala program.\n2025-2026: I facilitated a campus-wide pedagogy reading group that met monthly throughout the year.\n2025: I attended the Fall 2025 ArizMATYC conference\n2026: I attended the Spring 2026 MAA Rocky Mountain Section Meeting, and participated in the pre-meeting workshop on Desmos.\n2026: I participated in the workshop Getting Started with Online Courses through the New Mexico Online Hub.\n\nCurriculum Development:\n\n2025-2026: I was awarded an Open Textbook grant from the UNM OER program to develop a calculus curriculum and online textbook. The online textbook is anticipated to be publicly available in Spring 2027.\n2025-2026: I wrote course packets and corresponding websites for an activity-based curriculum for the pre-algebra (Math 99) and introductory algebra courses (Math 100) at UNM-Taos.\n2025-present: As part of the UNM-Taos Kickstarter II grant, I am working to develop technology modules for our algebra/precalculus course sequence.\n2026-present: as part of the UNM-Taos Kickstarter II grant, I am working to coordinate the scaffolding of topics and material across our mathematics courses.\n\nOther activities:\n\n2026: I served as the local organizer for Math + Me, a collaboration between the Paseo Project, UNM-Taos, and the Imaginary Project. We ran workshops where math and art students explored mathematics and 3D graphics, and subsequently hosted an art exhibit featuring student-created artworks in the UNM-Taos STEM building."
+  },
+  {
+    "objectID": "activities.html#lewis-clark-college",
+    "href": "activities.html#lewis-clark-college",
+    "title": "Professional Activities",
+    "section": "Lewis & Clark College",
+    "text": "Lewis & Clark College\nI have been on several faculty committees for the College of Arts & Sciences, including:\n\nCurriculum Committee for the College of Arts & Sciences, 2016–2022 and 2023–2024. I was committee chair in 2019/2020, 2020/2021, 2021/2022, 2023/2024.\nFaculty Council (an elected panel that advises the Dean), 2019–2021.\nLibrary & Educational Technology Committee, 2014–2016.\nAdmissions & Financial Aid Committee, 2010, 2012.\n\nI have served on several search committees:\n\n2023 Physics search\n2022 Biology search\n2015–2016 Physics search\n2013–2014 Sociology & Anthropology Search\n2013 Graduate School of Education search for Science\n2011–2012 Sociology & Anthropology Search\n2010–2011 Physics search\n\nI’ve also served on several other committees, including the working group that coordinated classroom logistics during covid restrictions (2020), as well as the steering committee for the summer science research program (2011–2019)."
+  },
+  {
+    "objectID": "activities.html#conference-organizing",
+    "href": "activities.html#conference-organizing",
+    "title": "Professional Activities",
+    "section": "Conference Organizing",
+    "text": "Conference Organizing\n\nI served as the local organizer for the Pacific Northwest Geometry Seminar when it was held at Lewis & Clark College in 2017 and in 2020.\nI was a co-PI on the Pacific Northwest Geometry Seminar grant, 2019–2022.\nI co-organized a Special Session at the 2021 Mathematical Congress of the Americas."
+  },
+  {
+    "objectID": "activities.html#editorial-boards",
+    "href": "activities.html#editorial-boards",
+    "title": "Professional Activities",
+    "section": "Editorial Boards",
+    "text": "Editorial Boards\n\nCambridge University Press, Textbook Advisory Board Member, 2021 – present\nMathematics Association of America, Associate Editor for MAA Press Textbook Series, 2021 – present"
+  },
+  {
+    "objectID": "quarto/tables.html",
+    "href": "quarto/tables.html",
+    "title": "Tables",
+    "section": "",
+    "text": "Tables are a bit of a hassle, as they render quite differently in HTML and PDF.\n\n\nFor an ordinary table, a markdown table works in both formats. The key is to increase the row height in the PDF version; otherwise the table is too crowded. The {=latex} blocks are ignored in HTML.\n:::{#fig-gini-squirrel-accumulation}\n```{=latex}\n\\renewcommand{\\arraystretch}{1.5}\n```\n| Percent of Squirrels | Percent of Piñon Nuts|\n| --- | --- |\n| 0.2 = lowest 20% | $\\frac{10}{300} \\approx 0.03$ |\n| 0.4 = lowest 40% | $\\frac{10+25}{300}\\approx 0.12$|\n| 0.6 = lowest 60% | |\n| 0.8 = lowest 80% | |\n| 1.0 = 100% | |\n\n```{=latex}\n\\renewcommand{\\arraystretch}{1}\n```\n\nThe accumulation table for the squirrels of Fred Baca Park.\n:::\nHere is how this renders in HTML:\n\n\n\n\n\n\nPercent of Squirrels\nPercent of Piñon Nuts\n\n\n\n\n0.2 = lowest 20%\n\\(\\frac{10}{300} \\approx 0.03\\)\n\n\n0.4 = lowest 40%\n\\(\\frac{10+25}{300}\\approx 0.12\\)\n\n\n0.6 = lowest 60%\n\n\n\n0.8 = lowest 80%\n\n\n\n1.0 = 100%\n\n\n\n\n\n\nFigure 1: The accumulation table for the squirrels of Fred Baca Park.\n\n\n\nAlways reset \\arraystretch to 1 afterward, or every later table in the document inherits the extra height.\nTo widen the columns of a markdown table, add a width option on the line after it:\n: {tbl-colwidths=\"[25,50,25]\"}\n\n\n\nWhen students write in the table, the PDF version needs a line under every row and room for handwriting, which a markdown table doesn’t give. I write two versions: a markdown table for the website, and a LaTeX table for the PDF.\n::: {.content-visible when-format=\"html\"}\n| Fraction | Simplified Fraction | Decimal |\n|----------|---------------------|---------|\n| $\\dfrac{1}{10}$ |  |  |\n| $\\dfrac{2}{10}$ |  |  |\n:::\n\n```{=latex}\n\\renewcommand{\\arraystretch}{2.2}\n\\begin{tabular}{|p{1.6in}|p{2.2in}|p{1.6in}|}\n\\hline\n\\textbf{Fraction} & \\textbf{Simplified Fraction} & \\textbf{Decimal} \\\\\n\\hline\n$\\dfrac{1}{10}$ &  &  \\\\ \\hline\n$\\dfrac{2}{10}$ &  &  \\\\ \\hline\n\\end{tabular}\n\\renewcommand{\\arraystretch}{1}\n```\n\nThe p{} widths fix each column’s width. With 1 inch margins, keep the total to about 6.4 inches.\nAn \\arraystretch of 2.2 to 2.5 leaves room for handwritten fractions.",
+    "crumbs": [
+      "Code snippets",
+      "Tables"
+    ]
+  },
+  {
+    "objectID": "quarto/tables.html#markdown-tables-with-more-room-in-the-pdf",
+    "href": "quarto/tables.html#markdown-tables-with-more-room-in-the-pdf",
+    "title": "Tables",
+    "section": "",
+    "text": "For an ordinary table, a markdown table works in both formats. The key is to increase the row height in the PDF version; otherwise the table is too crowded. The {=latex} blocks are ignored in HTML.\n:::{#fig-gini-squirrel-accumulation}\n```{=latex}\n\\renewcommand{\\arraystretch}{1.5}\n```\n| Percent of Squirrels | Percent of Piñon Nuts|\n| --- | --- |\n| 0.2 = lowest 20% | $\\frac{10}{300} \\approx 0.03$ |\n| 0.4 = lowest 40% | $\\frac{10+25}{300}\\approx 0.12$|\n| 0.6 = lowest 60% | |\n| 0.8 = lowest 80% | |\n| 1.0 = 100% | |\n\n```{=latex}\n\\renewcommand{\\arraystretch}{1}\n```\n\nThe accumulation table for the squirrels of Fred Baca Park.\n:::\nHere is how this renders in HTML:\n\n\n\n\n\n\nPercent of Squirrels\nPercent of Piñon Nuts\n\n\n\n\n0.2 = lowest 20%\n\\(\\frac{10}{300} \\approx 0.03\\)\n\n\n0.4 = lowest 40%\n\\(\\frac{10+25}{300}\\approx 0.12\\)\n\n\n0.6 = lowest 60%\n\n\n\n0.8 = lowest 80%\n\n\n\n1.0 = 100%\n\n\n\n\n\n\nFigure 1: The accumulation table for the squirrels of Fred Baca Park.\n\n\n\nAlways reset \\arraystretch to 1 afterward, or every later table in the document inherits the extra height.\nTo widen the columns of a markdown table, add a width option on the line after it:\n: {tbl-colwidths=\"[25,50,25]\"}",
+    "crumbs": [
+      "Code snippets",
+      "Tables"
+    ]
+  },
+  {
+    "objectID": "quarto/tables.html#fill-in-tables-for-a-workbook",
+    "href": "quarto/tables.html#fill-in-tables-for-a-workbook",
+    "title": "Tables",
+    "section": "",
+    "text": "When students write in the table, the PDF version needs a line under every row and room for handwriting, which a markdown table doesn’t give. I write two versions: a markdown table for the website, and a LaTeX table for the PDF.\n::: {.content-visible when-format=\"html\"}\n| Fraction | Simplified Fraction | Decimal |\n|----------|---------------------|---------|\n| $\\dfrac{1}{10}$ |  |  |\n| $\\dfrac{2}{10}$ |  |  |\n:::\n\n```{=latex}\n\\renewcommand{\\arraystretch}{2.2}\n\\begin{tabular}{|p{1.6in}|p{2.2in}|p{1.6in}|}\n\\hline\n\\textbf{Fraction} & \\textbf{Simplified Fraction} & \\textbf{Decimal} \\\\\n\\hline\n$\\dfrac{1}{10}$ &  &  \\\\ \\hline\n$\\dfrac{2}{10}$ &  &  \\\\ \\hline\n\\end{tabular}\n\\renewcommand{\\arraystretch}{1}\n```\n\nThe p{} widths fix each column’s width. With 1 inch margins, keep the total to about 6.4 inches.\nAn \\arraystretch of 2.2 to 2.5 leaves room for handwritten fractions.",
+    "crumbs": [
+      "Code snippets",
+      "Tables"
+    ]
+  },
+  {
+    "objectID": "quarto/multiple_columns.html",
+    "href": "quarto/multiple_columns.html",
+    "title": "Multiple columns",
+    "section": "",
+    "text": "This construction gives two columns in html output, but not in the pdf output.\nCode:\n::: {.columns}\n\n::: {.column width=\"45%\"}\nContent of the first column\n\n$$\\frac{d}{dx}\\left( \\frac{1}{x}\\right)=?$$\n:::\n\n::: {.column width=\"45%\"}\nContent of the second column \n\n- item\n- another item \n:::\n\n:::\nHere is the html output:\n\n\n\n\n\n\n\n\nContent of the first column\n\\[\\frac{d}{dx}\\left( \\frac{1}{x}\\right)=?\\]\n\nContent of the second column\n\nitem\nanother item\n\n\n\n\n\n\n\n\n\nFor my homework assignments, I often want two-columns in the pdf version, but one column in the html version. Here is code that does this.\nIn the header, include the following\n  pdf: \n    include-in-header:\n      text: |\n        \\usepackage{multicol}\nThe content itself looks like this:\n\n```{=latex}\n\\begin{multicols}{2}\n```\n\n1. Problem 1\n2. Problem 2\n3. Problem 3\n\n```{=latex}\n\\columnbreak\n```\n\n4. Problem 4\n5. Problem 5\n6. Problem 6\n```{=latex}\n\\end{multicols}\n```",
+    "crumbs": [
+      "Code snippets",
+      "Multiple columns"
+    ]
+  },
+  {
+    "objectID": "quarto/multiple_columns.html#columns-for-html-output",
+    "href": "quarto/multiple_columns.html#columns-for-html-output",
+    "title": "Multiple columns",
+    "section": "",
+    "text": "This construction gives two columns in html output, but not in the pdf output.\nCode:\n::: {.columns}\n\n::: {.column width=\"45%\"}\nContent of the first column\n\n$$\\frac{d}{dx}\\left( \\frac{1}{x}\\right)=?$$\n:::\n\n::: {.column width=\"45%\"}\nContent of the second column \n\n- item\n- another item \n:::\n\n:::\nHere is the html output:\n\n\n\n\n\n\n\n\nContent of the first column\n\\[\\frac{d}{dx}\\left( \\frac{1}{x}\\right)=?\\]\n\nContent of the second column\n\nitem\nanother item",
+    "crumbs": [
+      "Code snippets",
+      "Multiple columns"
+    ]
+  },
+  {
+    "objectID": "quarto/multiple_columns.html#columns-for-pdf-output",
+    "href": "quarto/multiple_columns.html#columns-for-pdf-output",
+    "title": "Multiple columns",
+    "section": "",
+    "text": "For my homework assignments, I often want two-columns in the pdf version, but one column in the html version. Here is code that does this.\nIn the header, include the following\n  pdf: \n    include-in-header:\n      text: |\n        \\usepackage{multicol}\nThe content itself looks like this:\n\n```{=latex}\n\\begin{multicols}{2}\n```\n\n1. Problem 1\n2. Problem 2\n3. Problem 3\n\n```{=latex}\n\\columnbreak\n```\n\n4. Problem 4\n5. Problem 5\n6. Problem 6\n```{=latex}\n\\end{multicols}\n```",
+    "crumbs": [
+      "Code snippets",
+      "Multiple columns"
+    ]
+  },
+  {
+    "objectID": "quarto/book_setup.html",
+    "href": "quarto/book_setup.html",
+    "title": "Book websites",
+    "section": "",
+    "text": "Quarto allows you to create books that are rendered both as HTML websites and also printable PDF documents. I call these “book websites”.\n\n\nBook websites requires several different files. Here is the workflow that I use to create book websites. My process follows the instructions given in the Quarto documentation:\nhttps://quarto.org/docs/books/\nThese notes assume using VS Code, and also assume the website will be hosted on GitHub.\n\n\nUsing VS Code, I select the command “Create Project” and then select “Book Project.” This creates bunch of files. After rendering, you’ll have a website as well as a pdf document, both living in the directory _book.\nI don’t like the default setup, so I make some changes right away.\n\n\n\nWe first make some changes to the file _quarto.yml. I want the output to be in a directory called docs. Do this by making the first three lines of the yml file\nproject:\n  type: book\n  output-dir: docs\nRender the project again. All the html, and the pdf output, should be inside the docs directory. You no longer need the _book directory.\nSecond, change the title and author. You are not Nora Jones.\nChange the date option to read\ndate: today\nFinally, remove the line\n- summary.qmd\nbecause we aren’t going to have a summary page.\n\n\n\nGo ahead and delete file summary.qmd.\nModify the content of index.qmd and intro.qmd.\n\n\n\nLet’s go ahead and publish the empty shell of a book website to the internet.\nAs the Quarto guide makes clear, there are several options for how to do this. I use a GitHub Action: every time I push to main, GitHub renders the project and publishes the result to a separate gh-pages branch.\nhttps://quarto.org/docs/publishing/github-pages.html#github-action\nWith this method, the rendered docs directory stays on my computer for previewing and never gets committed. Only the source files go to GitHub. The repository can be private (with a GitHub Pro account) while the website is public.\nHere are the steps:\n\nCreate a GitHub repository. Make the name something like math_123.\nMove all of the project files in to the main directory of the repository.\nCreate a .gitignore file so the rendered output stays off of GitHub:\n\n\n.gitignore\n\n/.quarto/\n/docs/\n*.quarto_ipynb\n.DS_Store\n\nIf the project uses Python, create a requirements.txt file listing the packages GitHub needs to install, one per line:\n\n\nrequirements.txt\n\njupyter\nmatplotlib\nnumpy\npyyaml\n\nCreate the file .github/workflows/publish.yml with the following contents. If the project has no Python, delete the two Python steps. If the project has no PDF output, delete the with: tinytex: true lines.\n\n\n.github/workflows/publish.yml\n\non:\n  push:\n    branches: [main]\n\nname: Render and publish\n\njobs:\n  build-deploy:\n    runs-on: ubuntu-latest\n    permissions:\n      contents: write\n    steps:\n      - name: Check out repository\n        uses: actions/checkout@v4\n\n      - name: Set up Python\n        uses: actions/setup-python@v5\n        with:\n          python-version: '3.11'\n\n      - name: Install Python packages\n        run: pip install -r requirements.txt\n\n      - name: Set up Quarto\n        uses: quarto-dev/quarto-actions/setup@v2\n        with:\n          tinytex: true\n\n      - name: Render and publish to gh-pages\n        uses: quarto-dev/quarto-actions/publish@v2\n        with:\n          target: gh-pages\n        env:\n          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}\n\nCommit and push to GitHub. On github.com, the Actions tab shows the render running. A green check means it worked, and there is now a gh-pages branch.\nGo to the repository on github.com. Select Settings at the top, and then Pages on the left side. You want to “deploy from a branch”. You want the branch to be gh-pages. You want the folder to be / (root). You want to save this information. (This step is only needed once.)\nAt the top, there could be a warning that the website is public. There should also be something indicating that the site is published, along with the url and an invitation to visit the site. Visit the site - it worked!\n\nFrom now on, publishing is just commit and push. If the site doesn’t update, check the Actions tab for a red X.\n\n\n\n\nHere is a sample .yml file showing the structure of a book project.\n\n\n_quarto.yml\n\nproject:\n  type: book\n  output-dir: docs\n\nbook:\n  title: \"Math 1220\"\n  author: \"Paul T Allen\"\n  date: today\n\n  chapters:\n    - index.qmd\n    - part: \"Functions\"\n      chapters:\n      - functions.qmd\n    - part: \"Linear Models\"\n      chapters:\n      - linear_intro.qmd\n      - linear_project.qmd\n    - part: \"Quadratic and Square Root Models\"\n      chapters:\n      - quad_intro.qmd\n      - quad_transformations.qmd\n      - quad_complete_square.qmd\n      - quad_square_root.qmd\n      - quad_parameter_fitting.qmd\n      - quad_project.qmd\n      - quad_review.qmd\n    - part: \"Exponentials and Logarithms\"\n      chapters:\n      - exp_intro.qmd\n      - exp_logarithms.qmd\n      - exp_calculator.qmd\n      - exp_percent_growth.qmd\n      - exp_natural_base.qmd\n      - exp_project.qmd\n      - exp_review.qmd\n    - part: \"Power Functions\"\n      chapters:\n      - power_intro.qmd\n      - power_plotting.qmd\n      - power_construction.qmd\n      - power_general.qmd\n      - power_review.qmd\n      - power_project.qmd\n    - part: \"Data and curve-fitting\"\n      chapters:\n      - data_linear_fitting.qmd\n      - data_log_plots.qmd\n      - data_log_log.qmd\n      - data_interest.qmd\n    - part: \"Compositions and Inverses\"\n      chapters:\n      - comp_intro.qmd\n      - comp_inverses.qmd\n      - comp_applications.qmd\n      \n \n  page-footer: \"Created by Paul T Allen. &lt;br&gt; The CC-BY license applies: &lt;https://creativecommons.org/licenses/by/4.0/&gt;\"\n\nformat:\n  html:\n    number-depth: 2\n    theme:\n      - cosmo\n      - brand\n    fig-align: center\n    fig-width: 5\n\n  pdf:\n    number-depth: 1\n    documentclass: scrbook\n    toc: true\n    toc-depth: 2\n    geometry:\n    - margin=1in\n    fig-align: center\n    fig-width: 5\n\njupyter: python3\necho: false",
+    "crumbs": [
+      "Books and websites",
+      "Book websites"
+    ]
+  },
+  {
+    "objectID": "quarto/book_setup.html#project-creation",
+    "href": "quarto/book_setup.html#project-creation",
+    "title": "Book websites",
+    "section": "",
+    "text": "Book websites requires several different files. Here is the workflow that I use to create book websites. My process follows the instructions given in the Quarto documentation:\nhttps://quarto.org/docs/books/\nThese notes assume using VS Code, and also assume the website will be hosted on GitHub.\n\n\nUsing VS Code, I select the command “Create Project” and then select “Book Project.” This creates bunch of files. After rendering, you’ll have a website as well as a pdf document, both living in the directory _book.\nI don’t like the default setup, so I make some changes right away.\n\n\n\nWe first make some changes to the file _quarto.yml. I want the output to be in a directory called docs. Do this by making the first three lines of the yml file\nproject:\n  type: book\n  output-dir: docs\nRender the project again. All the html, and the pdf output, should be inside the docs directory. You no longer need the _book directory.\nSecond, change the title and author. You are not Nora Jones.\nChange the date option to read\ndate: today\nFinally, remove the line\n- summary.qmd\nbecause we aren’t going to have a summary page.\n\n\n\nGo ahead and delete file summary.qmd.\nModify the content of index.qmd and intro.qmd.\n\n\n\nLet’s go ahead and publish the empty shell of a book website to the internet.\nAs the Quarto guide makes clear, there are several options for how to do this. I use a GitHub Action: every time I push to main, GitHub renders the project and publishes the result to a separate gh-pages branch.\nhttps://quarto.org/docs/publishing/github-pages.html#github-action\nWith this method, the rendered docs directory stays on my computer for previewing and never gets committed. Only the source files go to GitHub. The repository can be private (with a GitHub Pro account) while the website is public.\nHere are the steps:\n\nCreate a GitHub repository. Make the name something like math_123.\nMove all of the project files in to the main directory of the repository.\nCreate a .gitignore file so the rendered output stays off of GitHub:\n\n\n.gitignore\n\n/.quarto/\n/docs/\n*.quarto_ipynb\n.DS_Store\n\nIf the project uses Python, create a requirements.txt file listing the packages GitHub needs to install, one per line:\n\n\nrequirements.txt\n\njupyter\nmatplotlib\nnumpy\npyyaml\n\nCreate the file .github/workflows/publish.yml with the following contents. If the project has no Python, delete the two Python steps. If the project has no PDF output, delete the with: tinytex: true lines.\n\n\n.github/workflows/publish.yml\n\non:\n  push:\n    branches: [main]\n\nname: Render and publish\n\njobs:\n  build-deploy:\n    runs-on: ubuntu-latest\n    permissions:\n      contents: write\n    steps:\n      - name: Check out repository\n        uses: actions/checkout@v4\n\n      - name: Set up Python\n        uses: actions/setup-python@v5\n        with:\n          python-version: '3.11'\n\n      - name: Install Python packages\n        run: pip install -r requirements.txt\n\n      - name: Set up Quarto\n        uses: quarto-dev/quarto-actions/setup@v2\n        with:\n          tinytex: true\n\n      - name: Render and publish to gh-pages\n        uses: quarto-dev/quarto-actions/publish@v2\n        with:\n          target: gh-pages\n        env:\n          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}\n\nCommit and push to GitHub. On github.com, the Actions tab shows the render running. A green check means it worked, and there is now a gh-pages branch.\nGo to the repository on github.com. Select Settings at the top, and then Pages on the left side. You want to “deploy from a branch”. You want the branch to be gh-pages. You want the folder to be / (root). You want to save this information. (This step is only needed once.)\nAt the top, there could be a warning that the website is public. There should also be something indicating that the site is published, along with the url and an invitation to visit the site. Visit the site - it worked!\n\nFrom now on, publishing is just commit and push. If the site doesn’t update, check the Actions tab for a red X.",
+    "crumbs": [
+      "Books and websites",
+      "Book websites"
+    ]
+  },
+  {
+    "objectID": "quarto/book_setup.html#sample-.yml-file",
+    "href": "quarto/book_setup.html#sample-.yml-file",
+    "title": "Book websites",
+    "section": "",
+    "text": "Here is a sample .yml file showing the structure of a book project.\n\n\n_quarto.yml\n\nproject:\n  type: book\n  output-dir: docs\n\nbook:\n  title: \"Math 1220\"\n  author: \"Paul T Allen\"\n  date: today\n\n  chapters:\n    - index.qmd\n    - part: \"Functions\"\n      chapters:\n      - functions.qmd\n    - part: \"Linear Models\"\n      chapters:\n      - linear_intro.qmd\n      - linear_project.qmd\n    - part: \"Quadratic and Square Root Models\"\n      chapters:\n      - quad_intro.qmd\n      - quad_transformations.qmd\n      - quad_complete_square.qmd\n      - quad_square_root.qmd\n      - quad_parameter_fitting.qmd\n      - quad_project.qmd\n      - quad_review.qmd\n    - part: \"Exponentials and Logarithms\"\n      chapters:\n      - exp_intro.qmd\n      - exp_logarithms.qmd\n      - exp_calculator.qmd\n      - exp_percent_growth.qmd\n      - exp_natural_base.qmd\n      - exp_project.qmd\n      - exp_review.qmd\n    - part: \"Power Functions\"\n      chapters:\n      - power_intro.qmd\n      - power_plotting.qmd\n      - power_construction.qmd\n      - power_general.qmd\n      - power_review.qmd\n      - power_project.qmd\n    - part: \"Data and curve-fitting\"\n      chapters:\n      - data_linear_fitting.qmd\n      - data_log_plots.qmd\n      - data_log_log.qmd\n      - data_interest.qmd\n    - part: \"Compositions and Inverses\"\n      chapters:\n      - comp_intro.qmd\n      - comp_inverses.qmd\n      - comp_applications.qmd\n      \n \n  page-footer: \"Created by Paul T Allen. &lt;br&gt; The CC-BY license applies: &lt;https://creativecommons.org/licenses/by/4.0/&gt;\"\n\nformat:\n  html:\n    number-depth: 2\n    theme:\n      - cosmo\n      - brand\n    fig-align: center\n    fig-width: 5\n\n  pdf:\n    number-depth: 1\n    documentclass: scrbook\n    toc: true\n    toc-depth: 2\n    geometry:\n    - margin=1in\n    fig-align: center\n    fig-width: 5\n\njupyter: python3\necho: false",
+    "crumbs": [
+      "Books and websites",
+      "Book websites"
+    ]
+  },
+  {
+    "objectID": "quarto/website_setup.html",
+    "href": "quarto/website_setup.html",
+    "title": "Websites",
+    "section": "",
+    "text": "Websites\nIt is also possible to create HTML websites that don’t have a PDF version. The overall process is similar to the book website, but there are a few subtle differences in the structure of the .yml file.\nHere is a sample _quarto.yml for a website with a sidebar.\n\n\n_quarto.yml\n\nproject:\n  type: website\n  output-dir: docs\n\nwebsite:\n  title: \"Desmos tutorials\"\n  page-navigation: true\n  sidebar:\n    style: \"docked\"\n    search: true\n    contents:\n    - index.qmd\n    - section: \"Scientific calculator\"\n      contents:\n      - scientific_getting_started.qmd\n      - scientific_fractions.qmd\n      - scientific_practice.qmd\n    - section: \"Graphing calculator\"\n      contents:\n      - graphing_getting_started.qmd\n\n  page-footer: \"Created by Paul T Allen. The CC-BY license applies. &lt;https://creativecommons.org/licenses/by/4.0/&gt;\"\n\nformat:\n  html:\n    theme: cosmo\n    css: styles.css\n    toc: false\n\nThe main differences from a book:\n\ntype: website instead of type: book.\nPages are listed under website: in a sidebar (or a navbar), instead of under book: as chapters.\nThere is no PDF output, so there’s no pdf: section and no need for TinyTeX when publishing.\npage-navigation: true adds “previous” and “next” links at the bottom of each page, following the sidebar order.\n\nPublishing works the same way as for a book website. See Book websites.",
+    "crumbs": [
+      "Books and websites",
+      "Websites"
+    ]
+  },
+  {
+    "objectID": "quarto/sample_documents/quiz.html",
+    "href": "quarto/sample_documents/quiz.html",
+    "title": "Quiz 1 - Linear Functions",
+    "section": "",
+    "text": "2026 Spring, Math 123\n\nQuiz 1 - Linear Functions\n\nSketch the graph of the function \\(f(x) = 3(x-2) + 6\\). Find and label the \\(x\\) and \\(y\\) intercepts.\n\n\nFind the equation of the line whose graph is given below."
+  },
+  {
+    "objectID": "quarto/graphics_python.html",
+    "href": "quarto/graphics_python.html",
+    "title": "Graphics with Python",
+    "section": "",
+    "text": "It is important to remember to include alt-text for graphics.\nThe echo: false option hides the code, showing only the output.\nFor posting a single document to your LMS, the embed-resources: true option in the header is useful.\nThe Quarto Guide page on Python has a lot more to say.\nLabel the graphic with fig-title and reference using @fig-title.\nIf, like me, you install Python via Anaconda, then you will need to tell Quarto where to find Python. When using VS Code, this is done with the “Python: Select Interpreter” command.\nIf the PDF will be printed in black and white, don’t rely on color in the figures students see. Shade regions with hatching instead: facecolor='white', hatch='///', edgecolor='black'. (The hatching is drawn in the edge color, so edgecolor='none' makes it disappear.) Color is fine in solutions that only appear on the website.\nSet figsize in inches. That’s the printed size in the PDF, which matters when students need room to write next to a figure.",
+    "crumbs": [
+      "Code snippets",
+      "Graphics with Python"
+    ]
+  },
+  {
+    "objectID": "quarto/graphics_python.html#notes",
+    "href": "quarto/graphics_python.html#notes",
+    "title": "Graphics with Python",
+    "section": "",
+    "text": "It is important to remember to include alt-text for graphics.\nThe echo: false option hides the code, showing only the output.\nFor posting a single document to your LMS, the embed-resources: true option in the header is useful.\nThe Quarto Guide page on Python has a lot more to say.\nLabel the graphic with fig-title and reference using @fig-title.\nIf, like me, you install Python via Anaconda, then you will need to tell Quarto where to find Python. When using VS Code, this is done with the “Python: Select Interpreter” command.\nIf the PDF will be printed in black and white, don’t rely on color in the figures students see. Shade regions with hatching instead: facecolor='white', hatch='///', edgecolor='black'. (The hatching is drawn in the edge color, so edgecolor='none' makes it disappear.) Color is fine in solutions that only appear on the website.\nSet figsize in inches. That’s the printed size in the PDF, which matters when students need room to write next to a figure.",
+    "crumbs": [
+      "Code snippets",
+      "Graphics with Python"
+    ]
+  },
+  {
+    "objectID": "quarto/graphics_python.html#sample-code",
+    "href": "quarto/graphics_python.html#sample-code",
+    "title": "Graphics with Python",
+    "section": "Sample code",
+    "text": "Sample code\n```{python}\n#| label: fig-sine\n#| fig-cap: \"A simple sine wave\"\n#| fig-alt: \"Graph of sine from 0 to 2π\"\n#| echo: false\n\nimport matplotlib.pyplot as plt\nimport numpy as np\n\nplt.figure(figsize=(5, 3))\nx = np.linspace(0, 2 * np.pi, 100)\ny = np.sin(x)\n\nplt.plot(x, y)\nplt.title(\"Sine wave\")\nplt.grid()\nplt.show()\n```\n\nIn @fig-sine we have a sine wave.\nAnd here is the result.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nFigure 1: A simple sine wave\n\n\n\n\n\nIn Figure 1 we have a sine wave.",
+    "crumbs": [
+      "Code snippets",
+      "Graphics with Python"
+    ]
+  },
+  {
+    "objectID": "quarto/homework_template.html",
+    "href": "quarto/homework_template.html",
+    "title": "Homework template",
+    "section": "",
+    "text": "Homework template\nA simple homework assignment, with problems given in an enumerated list.\n\nHomework assignment HTML output\nHomework assignment PDF output\n\nHere is the source code.\n\n\nhomework.qmd\n\n---\ntoc: false\nnumber-sections: false\nformat-links: false\n\nformat:\n  html:\n    embed-resources: true\n\n  pdf: \n    geometry:\n    - margin = 0.75in\n    number-sections: false\n\njupyter: python3\necho: false\n---\n\n2026 Spring, Math 123\n\n# Homework 1 - Linear Functions\n\n1. Sketch the graph of the function $f(x) = 3(x-2) + 6$. Find and label the $x$ and $y$ intercepts.\n\n2. Find the equation of the line whose graph is given below.\n\n```{python}\n#| fig-alt: \"A line passing through the points (1,5) and (7,2) on a coordinate plane with no tick marks\"\n#| fig-align: center\n\nimport matplotlib.pyplot as plt\nimport numpy as np\n\nfig, ax = plt.subplots(figsize=(4, 3))\n\nm = (2 - 5) / (7 - 1)\nb = 5 - m * 1\n\nx = np.linspace(-1, 12, 100)\ny = m * x + b\n\nax.plot(x, y, 'b-')\nax.plot([1, 7], [5, 2], 'ko', markersize=6)\n\nax.annotate('(1, 5)', xy=(1, 5), xytext=(1.3, 5.1), fontsize=11)\nax.annotate('(7, 2)', xy=(7, 2), xytext=(7.1, 2.1), fontsize=11)\n\nax.axhline(0, color='black', linewidth=0.8)\nax.axvline(0, color='black', linewidth=0.8)\n\nax.set_xticks([])\nax.set_yticks([])\n\nplt.tight_layout()\nplt.show()\n```",
+    "crumbs": [
+      "Document templates",
+      "Homework template"
+    ]
+  },
+  {
+    "objectID": "scholarship.html",
+    "href": "scholarship.html",
+    "title": "Mathematics Scholarship",
+    "section": "",
+    "text": "Most of my technical mathematical work involves problems in geometric analysis and mathematical general relativity. More specifically, I work on theory for solving partial differential equations related to the Einstein equations. I have also supervised a large number of undergraduate projects."
+  },
+  {
+    "objectID": "scholarship.html#papers",
+    "href": "scholarship.html#papers",
+    "title": "Mathematics Scholarship",
+    "section": "Papers",
+    "text": "Papers\n\nPaul T. Allen, John M. Lee, and David Maxwell. Sobolev-class asymptotically hyperbolic manifolds and the Yamabe problem. To appear in Mémoires de la Société mathématique de France. https://arxiv.org/abs/2206.12854\nPaul T. Allen, James Isenberg, John M. Lee and Iva Stavrov Allen. Asymptotic Gluing of Shear-Free Hyperboloidal Initial Data Sets. Annales Henri Poincaré (2021). https://arxiv.org/abs/1912.02839\nPaul T. Allen. Boundary Value Problems and Finite Differences. College Math Journal 47 (2016), no. 1, 34–41.\nPaul T. Allen, James Isenberg, John M. Lee, Iva Stavrov Allen. The shear-free condition and constant-mean-curvature hyperboloidal initial data. Classical and Quantum Gravity, Volume 33, Number 11. arXiv:1506.06090\nPaul T. Allen and Iva Stavrov Allen. Smoothly compactifiable shear-free hyperboloidal data is dense in the physical topology. Annales Henri Poincaré (2017) 18: 2789. arXiv:1506.05842\nPaul T. Allen, James Isenberg, John M. Lee, Iva Stavrov Allen. Weakly asymptotically hyperbolic manifolds. Communications in Analysis and Geometry, Volume 26 (2018), Number 1. arXiv:1506.03399\nPaul T. Allen, Adam Layne, Katharine Tsukahara. The Dirichlet problem for curve shortening flow. (unpublished) arXiv:1208.3510\nPaul T. Allen, Lars Andersson, Alvaro Restuccia. Local well-posedness for membranes in the light cone gauge. Comm. Math. Phys. 301 (2011), no. 2, 383–410. http://arxiv.org/abs/0910.1488\nPaul T. Allen, Alan D. Rendall. Asymptotics of linearized cosmological perturbations. J. Hyperbolic Differ. Equ. 7 (2010), no. 2, 255–277. http://arxiv.org/abs/0906.2517\nPaul T. Allen, Adam Clausen, James Isenberg. Near-constant mean curvature solutions of the Einstein constraint equations with non-negative Yamabe metrics. Classical Quantum Gravity 25 (2008), no. 7, 075009, 15 pp. http://arxiv.org/abs/0710.0725\nPaul T. Allen, Lars Andersson, James Isenberg. Timelike minimal submanifolds of general co-dimension in Minkowski space time. J. Hyperbolic Differ. Equ. 3 (2006), no. 4, 691–700. http://arxiv.org/abs/math/0512036"
+  },
+  {
+    "objectID": "scholarship.html#select-presentations",
+    "href": "scholarship.html#select-presentations",
+    "title": "Mathematics Scholarship",
+    "section": "Select Presentations",
+    "text": "Select Presentations\n\nApril 2026: Talk at Rocky Mountain Section Meeting of the MAA (slides)\nSeptember 2023: Talk at Simons Center workshop “Mass, the Einstein Constraint Equations, and the Penrose Inequality Conjecture”\nApril 2023: Talk at the American Physical Society April Meeting session “Geometric Analysis and General Relativity”\nMarch 2020: Local organizer for the Pacific Northwest Geometry Seminar\nOctober 2019: Geometric Analysis Seminar at University of Oregon\nFebruary 2019: Oregon Liberal Arts Mathematics Colloquium at Linfield College\nJanuary 2019: Colloquium and Topology-Geometry Seminar at Oregon State University\nJanuary 2018: Talk in AMS Special Session on Mathematical Relativity and Geometric Analysis at JMM\nOctober 2017: Talk at Pacific University\nMarch 2017: Talk at the Charleston AMS meeting\nFebruary 2017: Short talk to math students at Lewis & Clark\nJuly 2016: Talk at BIRS workshop “Geometric Analysis and General Relativity”\nMarch 2016: Colloquium at University of Connecticut\nJanuary 2016: Short talk at the Joint Math Meetings\nSummer 2015: Mathematisches Forschungsinstitut Oberwolfach\nSpring 2015: Lewis & Clark Physics Colloquium\nFall 2014: Seattle University Mathematics Colloquium\nSummer 2014: University of Science & Technology of China, Geometric Analysis and Relativity\nSpring 2014: Willamette University Physics Colloquium"
+  },
+  {
+    "objectID": "scholarship.html#projects-with-undergraduate-students",
+    "href": "scholarship.html#projects-with-undergraduate-students",
+    "title": "Mathematics Scholarship",
+    "section": "Projects with Undergraduate Students",
+    "text": "Projects with Undergraduate Students\nI have supervised projects for undergraduate students on these topics:\n\nReaction-diffusion equations. I have supervised several projects related to numerical simulations of reaction-diffusion equations. Alison and Jenny completed a fun project on the Belousov-Zhabotinsky reaction. Sarah and Nuzhat both completed projects related to the FRAP imaging method.\nDiscrete analogs of differential equations. I have supervised two different projects related to discretizations of differential equations. Karlie and Sara worked on a project that established solutions to boundary value problems via discrete approximations. Eli and Mack studied flows of polygons that are semi-discrete analogs of the curve shortening flow.\nParabolic geometric flows. I have supervised two different projects related to parabolic geometric flows. Katie and Adam worked on the curve shortening flow subject to Dirichlet boundary conditions. Colin worked on a variant of the curve shortening flow arising from rotationally-symmetric mean curvature flow."
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "Courses taught include:\n\nMath 99 Pre-algebra\nMath 100 Introduction to Algebra\nMath 1215x Intermediate Algebra Part A\nMath 1215z Intermediate Algebra Part C\nMath 1220 College Algebra\nMath 1430 Applications Calculus I\nMath 1512 Calculus I\nMath 1522 Calculus II"
+  },
+  {
+    "objectID": "teaching.html#university-of-new-mexico---taos",
+    "href": "teaching.html#university-of-new-mexico---taos",
+    "title": "Teaching",
+    "section": "",
+    "text": "Courses taught include:\n\nMath 99 Pre-algebra\nMath 100 Introduction to Algebra\nMath 1215x Intermediate Algebra Part A\nMath 1215z Intermediate Algebra Part C\nMath 1220 College Algebra\nMath 1430 Applications Calculus I\nMath 1512 Calculus I\nMath 1522 Calculus II"
+  },
+  {
+    "objectID": "teaching.html#lewis-clark-college",
+    "href": "teaching.html#lewis-clark-college",
+    "title": "Teaching",
+    "section": "Lewis & Clark College",
+    "text": "Lewis & Clark College\nAs a faculty member at a small liberal arts college, I taught a wide variety of courses, ranging from first-year seminars to advanced mathematics classes. Courses taught include:\n\nMath 103 Perspectives in Mathematics\nMath 131 Calculus I\nMath 132 Calculus II\nMath 233 Calculus III\nMath 225 Linear Algebra\nMath 235 Differential Equations\nMath 282 Modeling Competition Preparation\nMath 305 Partial Differential Equations (formerly titled Calculus IV)\nMath 355 Geometry\nMath 358 Topology\nMath 365 Complex Variables\nMath 441 Real Analysis\nMath 442 Advanced Topics in Analysis & Topology\nCS 171 Computer Science I\nCore 107 Exploration & Discovery II (first-year seminar course)\nCore 121 Numbers (first-year seminar course)\n\nI have also supervised numerous independent study courses on a wide range of topics."
+  },
+  {
+    "objectID": "teaching.html#university-of-washington-tacoma",
+    "href": "teaching.html#university-of-washington-tacoma",
+    "title": "Teaching",
+    "section": "University of Washington Tacoma",
+    "text": "University of Washington Tacoma\nDuring my short time at UWT, I taught calculus, differential equations, and statistics."
+  },
+  {
+    "objectID": "teaching.html#university-of-oregon",
+    "href": "teaching.html#university-of-oregon",
+    "title": "Teaching",
+    "section": "University of Oregon",
+    "text": "University of Oregon\nWhile a graduate student at the University of Oregon, I was the instructor of record for a wide variety of 100-level mathematics courses including: college algebra, trigonometry, differential & integral calculus, and calculus for life sciences."
+  }
+]
