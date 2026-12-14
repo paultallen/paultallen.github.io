@@ -7,32 +7,32 @@
     "text": "Free, openly licensed curricula I have developed or am currently developing."
   },
   {
+    "objectID": "curricula.html#pre-algebra",
+    "href": "curricula.html#pre-algebra",
+    "title": "Open Curricula",
+    "section": "Pre-Algebra",
+    "text": "Pre-Algebra\nStarting in Spring 2027, we are using this curriculum at UNM-Taos for the Math 99 course. This curriculum is available both as a pdf workbook and also as a website that include solutions.\nPre-Algebra - Current Web Version\nPre-Algebra - Workbook (pdf)"
+  },
+  {
     "objectID": "curricula.html#introductory-algebra",
     "href": "curricula.html#introductory-algebra",
     "title": "Open Curricula",
     "section": "Introductory Algebra",
-    "text": "Introductory Algebra\nThe following curriculum is currently being used at UNM-Taos for the Math 100 course. This curriculum is available both as a pdf workbook and also as a website.\nIntroductory Algebra - Current Web Version\nIntroductory Algebra - Fall 2026 Workbook (pdf)"
+    "text": "Introductory Algebra\nThe following curriculum is currently being used at UNM-Taos for the Math 100 course. This curriculum is available both as a pdf workbook and also as a website that includes solutions.\nIntroductory Algebra - Current Web Version\nIntroductory Algebra - Fall 2026 Workbook (pdf)"
   },
   {
     "objectID": "curricula.html#college-algebra",
     "href": "curricula.html#college-algebra",
     "title": "Open Curricula",
     "section": "College Algebra",
-    "text": "College Algebra\ncoming soon"
+    "text": "College Algebra\nA college-algebra curriculum, designed for the Math 1220 course at UNM-Taos, is currently under development. You can view the latest draft here:\n\nCollege Algebra - Current Web Version (under development)"
   },
   {
     "objectID": "curricula.html#applications-calculus",
     "href": "curricula.html#applications-calculus",
     "title": "Open Curricula",
     "section": "Applications Calculus",
-    "text": "Applications Calculus\ncoming soon"
-  },
-  {
-    "objectID": "curricula.html#quarto-for-course-materials",
-    "href": "curricula.html#quarto-for-course-materials",
-    "title": "Open Curricula",
-    "section": "Quarto for Course Materials",
-    "text": "Quarto for Course Materials\nQuarto for course materials: setup notes, templates, and code snippets for writing course materials in Quarto, including the slides from my 2026 MAA talk."
+    "text": "Applications Calculus\nAn applications calculus curriculum, designed for the Math 1430 course at UNM, is currently under development. You can view the latest draft here:\n\nApplications Calculus - Current Web Version (under development)"
   },
   {
     "objectID": "curricula.html#other-projects",
@@ -40,6 +40,13 @@
     "title": "Open Curricula",
     "section": "Other Projects",
     "text": "Other Projects\n\nMath Practice A mobile-friendly site where students can drill themselves on basic addition, subtraction, multiplication, division.\nGlued tic-tac-toe A mobile-friendly site where you can play tic-tac-toe on a square with glued edges. Inspired by activities in Jeffrey Week’s book The Shape of Space."
+  },
+  {
+    "objectID": "curricula.html#quarto",
+    "href": "curricula.html#quarto",
+    "title": "Open Curricula",
+    "section": "Quarto",
+    "text": "Quarto\nI use Quarto markdown to develop course materials. The following page contains notes about my setup, a few templates, and code snippets.\n\nQuarto for course materials\n\nIn 2026, I gave a talk at the Rocky Mountain MAA regional meeting about using Quarto. Here are slides from that talk:\n\nAccessible Course Materials with Quarto Markdown"
   },
   {
     "objectID": "quarto/tables.html",

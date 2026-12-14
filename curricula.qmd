@@ -4,28 +4,50 @@ title: "Open Curricula"
 
 Free, openly licensed curricula I have developed or am currently developing.
 
+## Pre-Algebra
+Starting in Spring 2027, we are using this curriculum at UNM-Taos for the Math 99 course. This curriculum is available both as a pdf workbook and also as a website that include solutions.
+
+[Pre-Algebra - Current Web Version](https://paultallen.github.io/math_99/)
+
+[Pre-Algebra - Workbook (pdf)](https://paultallen.github.io/math_99/Math-99.pdf)
+
 ## Introductory Algebra
-The following curriculum is currently being used at UNM-Taos for the Math 100 course. This curriculum is available both as a pdf workbook and also as a website.
+The following curriculum is currently being used at UNM-Taos for the Math 100 course. This curriculum is available both as a pdf workbook and also as a website that includes solutions.
 
 [Introductory Algebra - Current Web Version](https://paultallen.github.io/math_100/)
 
 [Introductory Algebra - Fall 2026 Workbook (pdf)](files/Math-100-Fall-2026-Edition.pdf)
 
 ## College Algebra
-_coming soon_
+A college-algebra curriculum, designed for the Math 1220 course at UNM-Taos, is currently under development. You can view the latest draft here:
+
+- [College Algebra - Current Web Version (under development)](https://paultallen.github.io/math_1220/)
 
 ## Applications Calculus
-_coming soon_
+An applications calculus curriculum, designed for the Math 1430 course at UNM, is currently under development.
+You can view the latest draft here:
 
-## Quarto for Course Materials
+- [Applications Calculus - Current Web Version (under development)](https://paultallen.github.io/math_1430/)
 
-[Quarto for course materials](quarto/index.qmd): setup notes, templates, and code snippets for writing course materials in Quarto, including the slides from my 2026 MAA talk.
+
 
 ## Other Projects
 
 - [Math Practice](https://paultallen.github.io/math_facts_practice/index.html) A mobile-friendly site where students can drill themselves on basic addition, subtraction, multiplication, division.
 
 - [Glued tic-tac-toe](https://paultallen.github.io/tic-tac-toe/) A mobile-friendly site where you can play tic-tac-toe on a square with glued edges. Inspired by activities in Jeffrey Week's book _The Shape of Space_.
+
+
+## Quarto 
+
+I use Quarto markdown to develop course materials.
+The following page contains notes about my setup, a few templates, and code snippets.
+
+- [Quarto for course materials](quarto/index.qmd)
+
+In 2026, I gave a talk at the Rocky Mountain MAA regional meeting about using Quarto. Here are slides from that talk:
+
+- [Accessible Course Materials with Quarto Markdown](quarto/2026_maa_presentation.qmd)
 
 :::{.content-hidden}
 ## Differential Equations
