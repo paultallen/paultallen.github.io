@@ -48,6 +48,7 @@ website:
 
 format:
   html:
+    html-math-method: mathml
     theme: flatly
     toc: true
     toc-title: "On this page"
