@@ -11,12 +11,12 @@ Starting in Spring 2027, we are using this curriculum at UNM-Taos for the Math 9
 
 [Pre-Algebra - Workbook (pdf)](https://paultallen.github.io/math_99/Math-99.pdf)
 
-## Introductory Algebra
+## Introduction to Algebra
 The following curriculum is currently being used at UNM-Taos for the Math 100 course. This curriculum is available both as a pdf workbook and also as a website that includes solutions.
 
-[Introductory Algebra - Current Web Version](https://paultallen.github.io/math_100/)
+[Introduction to Algebra - Current Web Version](https://paultallen.github.io/math_100/)
 
-[Introductory Algebra - Fall 2026 Workbook (pdf)](files/Math-100-Fall-2026-Edition.pdf)
+[Introduction to Algebra - Fall 2026 Workbook (pdf)](files/Math-100-Fall-2026-Edition.pdf)
 
 ## College Algebra
 A college-algebra curriculum, designed for the Math 1220 course at UNM-Taos, is currently under development. You can view the latest draft here:

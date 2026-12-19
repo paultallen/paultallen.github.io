@@ -34,7 +34,7 @@ Curriculum Development:
 - 2026-present: as part of the UNM-Taos Kickstarter II grant, I am working to coordinate the scaffolding of topics and material across our mathematics courses.
 - 2025-present: As part of the UNM-Taos Kickstarter II grant, I am working to develop technology modules for our algebra/precalculus course sequence.
 - 2025-2026: I was awarded an Open Textbook grant from the UNM OER program to develop a calculus curriculum and online textbook. The online textbook is anticipated to be publicly available in Spring 2027.
-- 2025-2026: I wrote course packets and corresponding websites for an activity-based curriculum for the pre-algebra (Math 99) and introductory algebra courses (Math 100) at UNM-Taos.
+- 2025-2026: I wrote course packets and corresponding websites for an activity-based curriculum for the Pre-Algebra (Math 99) and Introduction to Algebra (Math 100) courses at UNM-Taos.
 
 Other activities:
 

@@ -42,4 +42,4 @@ Caveat: I am not an expert in Quarto, typesetting, or programming. I use an AI a
 
 ## Courses built this way
 
-- [Introductory Algebra (Math 100)](https://paultallen.github.io/math_100/)
+- [Introduction to Algebra (Math 100)](https://paultallen.github.io/math_100/)
