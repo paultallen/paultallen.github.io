@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.9">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -104,7 +104,9 @@ window.document.addEventListener("DOMContentLoaded", function () {
           hideBackToTop();
         } else if (
           window.innerHeight + currentScrollTop >=
-          document.body.offsetHeight
+          // 1px tolerance: sub-pixel scroll positions (e.g. Firefox) can
+          // stop a fraction short of the document height at the bottom
+          document.documentElement.scrollHeight - 1
         ) {
           showBackToTop();
         }
@@ -4070,7 +4072,7 @@ vertical-align: -.125em;
 <li><p>Sketch the graph of the function <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>3</mn><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">f(x) = 3(x-2) + 6</annotation></semantics></math>. Find and label the <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> intercepts.</p></li>
 <li><p>Find the equation of the line whose graph is given below.</p></li>
 </ol>
-<div id="91b55556" class="cell" data-execution_count="1">
+<div id="c3dcf7db" class="cell" data-execution_count="1">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
