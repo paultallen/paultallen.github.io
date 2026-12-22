@@ -16,6 +16,8 @@ The following curriculum is currently being used at UNM-Taos for the Math 100 co
 
 [Introduction to Algebra - Current Web Version](https://paultallen.github.io/math_100/)
 
+[Introduction to Algebra - Spring 2027 Workbook (pdf)](files/Math-100-Spring-2027-Edition.pdf)
+
 [Introduction to Algebra - Fall 2026 Workbook (pdf)](files/Math-100-Fall-2026-Edition.pdf)
 
 ## College Algebra
